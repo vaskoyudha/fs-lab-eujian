@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "FS Lab (experimental)",
+  "version": "0.4.0",
+  "description": "Local lab extension for testing client-side fullscreen and visibility anti-cheat. Not for real exams.",
+  "minimum_chrome_version": "111",
+  "permissions": ["scripting", "storage", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "FS Lab",
+    "default_popup": "popup.html"
+  }
+}

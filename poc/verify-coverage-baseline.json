@@ -1,0 +1,61 @@
+{
+  "done": true,
+  "out": {
+    "marker": true,
+    "before": {
+      "fullscreenElement": false,
+      "innerWidth": 900,
+      "outerWidth": 900,
+      "screenX": 10,
+      "clientWidth": 900,
+      "rectWidth": 900,
+      "visualWidth": 900,
+      "displayFullscreen": false,
+      "displayBrowser": true,
+      "pointerLocked": false,
+      "hidden": false,
+      "hasFocus": true
+    },
+    "frames": {
+      "blank": {
+        "marker": false,
+        "hidden": false,
+        "hasFocus": false
+      },
+      "srcdoc": {
+        "marker": false,
+        "hidden": false,
+        "hasFocus": false
+      },
+      "blob": {
+        "marker": false,
+        "hidden": false,
+        "hasFocus": false
+      }
+    },
+    "crossToString": "function hasFocus() { return true; }",
+    "crossEvents": [],
+    "after": {
+      "fullscreenElement": true,
+      "innerWidth": 1600,
+      "outerWidth": 900,
+      "outerHeight": 650,
+      "screenX": 10,
+      "screenY": 10,
+      "clientWidth": 900,
+      "clientHeight": 650,
+      "bodyClientWidth": 884,
+      "rectWidth": 900,
+      "rectHeight": 403.875,
+      "visualWidth": 900,
+      "displayFullscreen": false,
+      "displayBrowser": true,
+      "cssPosition": "fixed",
+      "matchesFs": true,
+      "pointerLocked": true,
+      "hidden": false,
+      "hasFocus": true,
+      "screenSpoof": true
+    }
+  }
+}

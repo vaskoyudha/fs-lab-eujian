@@ -1,0 +1,83 @@
+{
+  "done": true,
+  "out": {
+    "marker": true,
+    "before": {
+      "fullscreenElement": false,
+      "innerWidth": 900,
+      "outerWidth": 900,
+      "screenX": 10,
+      "clientWidth": 900,
+      "rectWidth": 900,
+      "visualWidth": 900,
+      "displayFullscreen": false,
+      "displayBrowser": true,
+      "pointerLocked": false,
+      "hidden": false,
+      "hasFocus": true
+    },
+    "frames": {
+      "blank": {
+        "marker": true,
+        "hidden": false,
+        "hasFocus": true
+      },
+      "srcdoc": {
+        "marker": true,
+        "hidden": false,
+        "hasFocus": true
+      },
+      "blob": {
+        "marker": true,
+        "hidden": false,
+        "hasFocus": true
+      },
+      "sandboxed": {
+        "marker": true,
+        "hidden": false,
+        "hasFocus": true
+      }
+    },
+    "popup": {
+      "marker": true,
+      "crossToString": "function hasFocus() { [native code] }"
+    },
+    "cssDisplayMode": "block",
+    "mediaStyle": "#css-probe { display: block; }",
+    "sheetCount": 2,
+    "crossToString": "function hasFocus() { [native code] }",
+    "crossEvents": [],
+    "rAF": {
+      "toString": "function requestAnimationFrame() { [native code] }",
+      "cancelToString": "function cancelAnimationFrame() { [native code] }",
+      "visibleFires": true
+    },
+    "probeHits": [
+      "beforeunload"
+    ],
+    "onbeforeunloadIsNull": true,
+    "onbeforeunloadAfterSet": null,
+    "after": {
+      "fullscreenElement": true,
+      "innerWidth": 1600,
+      "outerWidth": 1600,
+      "outerHeight": 900,
+      "screenX": 0,
+      "screenY": 0,
+      "clientWidth": 1600,
+      "clientHeight": 900,
+      "bodyClientWidth": 884,
+      "rectWidth": 1600,
+      "rectHeight": 900,
+      "visualWidth": 1600,
+      "displayFullscreen": true,
+      "displayBrowser": false,
+      "cssPosition": "fixed",
+      "matchesFs": true,
+      "pointerLocked": true,
+      "hidden": false,
+      "hasFocus": true,
+      "screenSpoof": true
+    }
+  }
+}

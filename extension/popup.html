@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  :root { color-scheme: dark; }
+  body {
+    width: 290px;
+    margin: 0;
+    padding: 14px;
+    font: 13px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: #14161a;
+    color: #e6e8eb;
+  }
+  h1 { margin: 0 0 2px; font-size: 14px; letter-spacing: .2px; }
+  .version { color: #6f7682; font-size: 11px; margin-bottom: 12px; }
+  .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid #262a31;
+    border-radius: 8px;
+    background: #181b20;
+  }
+  .label { font-weight: 600; }
+  .sub { color: #a7adb7; font-size: 11px; margin-top: 2px; }
+  .switch { position: relative; display: inline-block; width: 42px; height: 24px; flex: none; }
+  .switch input { opacity: 0; width: 0; height: 0; }
+  .slider {
+    position: absolute;
+    inset: 0;
+    cursor: pointer;
+    background: #3a3f48;
+    border-radius: 99px;
+    transition: background .15s ease;
+  }
+  .slider::before {
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    left: 3px;
+    top: 3px;
+    border-radius: 50%;
+    background: #e6e8eb;
+    transition: transform .15s ease;
+  }
+  .switch input:checked + .slider { background: #2f7d4f; }
+  .switch input:checked + .slider::before { transform: translateX(18px); }
+  .status {
+    margin-top: 10px;
+    padding: 8px;
+    border-radius: 6px;
+    background: #1b2a20;
+    color: #7ee2a8;
+    font-size: 11px;
+  }
+  .status.off { background: #2a1d1d; color: #f0a0a0; }
+  .status.warn { background: #332515; color: #f0c987; }
+  .note { margin-top: 10px; color: #8b929d; font-size: 11px; }
+  ul { margin: 8px 0 0; padding-left: 16px; color: #a7adb7; font-size: 11px; }
+  li { margin-bottom: 2px; }
+</style>
+</head>
+<body>
+  <h1>FS Lab</h1>
+  <div class="version" id="version">experimental</div>
+
+  <div class="row">
+    <div>
+      <div class="label">Extension</div>
+      <div class="sub" id="state-text">checking…</div>
+    </div>
+    <label class="switch" title="Toggle FS Lab">
+      <input type="checkbox" id="toggle">
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="row">
+    <div>
+      <div class="label">This site</div>
+      <div class="sub" id="site-text">checking…</div>
+    </div>
+    <label class="switch" title="Toggle FS Lab for this site">
+      <input type="checkbox" id="site-toggle">
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="status warn" id="tab-state">Checking this tab…</div>
+
+  <ul>
+    <li>fakes fullscreen enter/exit calls</li>
+    <li>forges fullscreenElement + change events</li>
+    <li>hides visibility, blur and focus signals</li>
+    <li>keeps rAF running when the tab is hidden</li>
+    <li>masks patched functions as native</li>
+  </ul>
+
+  <div class="note">Changes apply to new page loads. Reload open tabs after toggling. Turning it off does not undo patches already applied to a loaded page.</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

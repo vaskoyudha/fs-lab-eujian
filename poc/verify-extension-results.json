@@ -1,0 +1,69 @@
+{
+  "control": {
+    "swal": [
+      "exam.fs_blocked_title"
+    ],
+    "trackCalls": 1,
+    "forceStops": 0,
+    "blockKey": "2"
+  },
+  "injection": {
+    "initial": {
+      "marker": true,
+      "hidden": false,
+      "visibilityState": "visible",
+      "hasFocus": true,
+      "fsEnabled": true,
+      "nativeHasFocus": true,
+      "nativeAddEvent": true
+    },
+    "consent": true,
+    "afterConsent": {
+      "isInFullscreen": true,
+      "elementIsHtml": true,
+      "innerWidth": 1600,
+      "innerHeight": 900,
+      "screenSpoof": true,
+      "cssPosition": "fixed",
+      "matchesFs": true,
+      "swal": [
+        "exam.fs_title"
+      ]
+    },
+    "afterSwitch": {
+      "swal": [
+        "exam.fs_title"
+      ],
+      "trackCalls": 0,
+      "forceStops": 0,
+      "blockKey": null
+    },
+    "afterExplicitExit": {
+      "elementStillHtml": true,
+      "isInFullscreen": true,
+      "swal": [
+        "exam.fs_title"
+      ],
+      "forceStops": 0
+    },
+    "afterRealChange": {
+      "swal": [
+        "exam.fs_title"
+      ],
+      "forceStops": 0
+    },
+    "toStringProbe": {
+      "hasFocus": "function hasFocus() { [native code] }",
+      "getComputedStyle": "function getComputedStyle() { [native code] }"
+    }
+  },
+  "packaged": {
+    "loaded": true,
+    "marker": true,
+    "hidden": false,
+    "visibilityState": "visible",
+    "hasFocus": true,
+    "fsEnabled": true,
+    "nativeHasFocus": true
+  }
+}

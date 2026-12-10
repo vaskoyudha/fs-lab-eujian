@@ -1,0 +1,81 @@
+{
+  "extensionId": "dnddoeimlckmggeffkbbjfdbgmfeefmc",
+  "manifestVersion": "0.4.0",
+  "registeredAtStart": 1,
+  "initialMarker": true,
+  "popupInitial": {
+    "checked": true,
+    "state": "On — injects on allowed sites",
+    "siteChecked": true,
+    "siteText": "127.0.0.1 — allowed (all sites)",
+    "tabState": "Active on this tab."
+  },
+  "siteBefore": {
+    "storage": {},
+    "registered": [
+      {
+        "allFrames": true,
+        "id": "fs-lab-main",
+        "js": [
+          "inject.js"
+        ],
+        "matchOriginAsFallback": true,
+        "matches": [
+          "<all_urls>"
+        ],
+        "persistAcrossSessions": true,
+        "runAt": "document_start",
+        "world": "MAIN"
+      }
+    ]
+  },
+  "siteOff": {
+    "storage": {
+      "hosts": []
+    },
+    "registered": []
+  },
+  "markerAfterSiteOff": false,
+  "siteOn": {
+    "storage": {
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    "registered": [
+      {
+        "allFrames": true,
+        "id": "fs-lab-main",
+        "js": [
+          "inject.js"
+        ],
+        "matchOriginAsFallback": true,
+        "matches": [
+          "*://127.0.0.1/*"
+        ],
+        "persistAcrossSessions": true,
+        "runAt": "document_start",
+        "world": "MAIN"
+      }
+    ]
+  },
+  "markerAfterSiteOn": true,
+  "offState": {
+    "storage": {
+      "enabled": false
+    },
+    "registered": 0
+  },
+  "markerAfterOff": false,
+  "onState": {
+    "storage": {
+      "enabled": true
+    },
+    "registered": 1
+  },
+  "markerAfterOn": true,
+  "reopened": {
+    "checked": true,
+    "state": "On — injects on allowed sites"
+  }
+}

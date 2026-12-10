@@ -1,0 +1,78 @@
+{
+  "scenarioA": {
+    "initial": {
+      "isEnabled": true,
+      "isFullscreen": false,
+      "element": "null",
+      "enabled": true,
+      "raw": {
+        "requestFullscreen": "requestFullscreen",
+        "exitFullscreen": "exitFullscreen",
+        "fullscreenElement": "fullscreenElement",
+        "fullscreenEnabled": "fullscreenEnabled",
+        "fullscreenchange": "fullscreenchange",
+        "fullscreenerror": "fullscreenerror"
+      }
+    },
+    "descriptor": {
+      "configurable": true,
+      "hasGet": true,
+      "hasSet": true
+    },
+    "beforeSpoof": false,
+    "afterSpoof": true,
+    "elementIsHtml": true,
+    "enteredBranch": {
+      "swal": [],
+      "isInFullscreen": true
+    },
+    "exitBranch": {
+      "swal": [
+        "exam.fs_exit_title"
+      ]
+    }
+  },
+  "scenarioB": {
+    "replaceable": true,
+    "consent": true,
+    "afterConsent": {
+      "isInFullscreen": false,
+      "swal": [
+        "exam.fs_title"
+      ],
+      "events": [
+        "on:change",
+        "request"
+      ],
+      "realElement": "null"
+    },
+    "afterUnfocus": {
+      "swal": [
+        "exam.fs_title",
+        "exam.fs_blocked_title"
+      ],
+      "trackCalls": 1,
+      "forceStops": 0,
+      "blockKey": "2"
+    },
+    "afterLocalStorageTamper": "0",
+    "managerDescriptor": {
+      "writable": true,
+      "configurable": true
+    }
+  },
+  "scenarioC": {
+    "consent": true,
+    "isInFullscreen": true,
+    "browserElement": "null",
+    "browserFullscreen": false,
+    "swal": [
+      "exam.fs_title"
+    ]
+  },
+  "scenarioD": {
+    "swal": [],
+    "trackCalls": 0,
+    "forceStops": 0
+  }
+}

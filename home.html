@@ -1,0 +1,1537 @@
+<!DOCTYPE html>
+<html lang="id" data-bg="polos">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="w1xOFeo2N2mTfMyWQxgwB5OKsyQLWE92TnkbN1qU">
+            <title>E-Ujian - Aplikasi Ujian Online CBT untuk Sekolah dan Madrasah</title>
+    
+    <link rel="icon" type="image/png" sizes="32x32" href="https://d2dro6vj45qr65.cloudfront.net/assets/images/favicon-32x32.png?v=fc16e343a5">
+
+    <link rel="preload" as="style" href="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/app-B9ZeyiV_.css" /><link rel="preload" as="style" href="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/public-CGlE-ILA.css" /><link rel="modulepreload" as="script" href="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/app-B-XTIjy4.js" /><link rel="modulepreload" as="script" href="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/module.esm-UQ3Gm4yA.js" /><link rel="modulepreload" as="script" href="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/quill--fBJ3p-4.js" /><link rel="modulepreload" as="script" href="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/image-upload-BzIARtT4.js" /><link rel="stylesheet" href="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/app-B9ZeyiV_.css" /><link rel="stylesheet" href="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/public-CGlE-ILA.css" /><script type="module" src="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/app-B-XTIjy4.js"></script>
+        
+        <meta name="description" content="Aplikasi ujian online (CBT) untuk sekolah, madrasah, dan lembaga pendidikan. Buat, kelola, dan analisis ujian dalam hitungan menit, tanpa instalasi dan tanpa server sendiri.">
+    <meta name="keywords" content="ujian online, tes online, CBT, computer based test, ujian digital, aplikasi ujian, e-ujian, platform ujian">
+    <link rel="canonical" href="https://e-ujian.com">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://e-ujian.com">
+    <meta property="og:title" content="E-Ujian - Aplikasi Ujian Online CBT untuk Sekolah dan Madrasah">
+    <meta property="og:description" content="Aplikasi ujian online (CBT) untuk sekolah, madrasah, dan lembaga pendidikan. Buat, kelola, dan analisis ujian dalam hitungan menit, tanpa instalasi dan tanpa server sendiri.">
+    <meta property="og:image" content="https://s3.ap-southeast-1.amazonaws.com/cdn.e-ujian.com/static-assets/images/og-image.jpg">
+    <meta property="og:site_name" content="E-Ujian">
+    <meta property="og:locale" content="id_ID">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="E-Ujian - Aplikasi Ujian Online CBT untuk Sekolah dan Madrasah">
+    <meta name="twitter:description" content="Aplikasi ujian online (CBT) untuk sekolah, madrasah, dan lembaga pendidikan. Buat, kelola, dan analisis ujian dalam hitungan menit, tanpa instalasi dan tanpa server sendiri.">
+    <meta name="twitter:image" content="https://s3.ap-southeast-1.amazonaws.com/cdn.e-ujian.com/static-assets/images/og-image.jpg">
+
+    <link rel="modulepreload" as="script" href="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/landing-D3fOwjp-.js" /><link rel="modulepreload" as="script" href="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/landing-tenant-showcase-m1s1lCce.js" /><script type="module" src="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/landing-D3fOwjp-.js"></script><script type="module" src="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/landing-tenant-showcase-m1s1lCce.js"></script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "E-Ujian",
+        "url": "https://e-ujian.com",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "description": "Aplikasi ujian online (CBT) untuk sekolah, madrasah, dan lembaga pendidikan. Buat, kelola, dan analisis ujian dalam hitungan menit, tanpa instalasi dan tanpa server sendiri.",
+        "inLanguage": "id",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "IDR"
+        },
+        "provider": {
+            "@type": "Organization",
+            "name": "E-Ujian",
+            "url": "https://e-ujian.com"
+        }
+    }
+    </script>
+</head>
+<body class="font-sans antialiased bg-white text-gray-900">
+            <header class="pub-nav" id="pub-nav"
+        x-data="{ open: false, scrolled: false }"
+        x-init="scrolled = window.scrollY > 8"
+        @scroll.window.passive="scrolled = window.scrollY > 8"
+        @keydown.escape.window="open = false"
+        :class="{ 'pub-nav-solid': scrolled || open }">
+    <div class="pub-nav-inner">
+        <a href="https://app.e-ujian.com" class="pub-nav-brand" aria-label="e-ujian">
+            <span role="img" aria-label="e-ujian.com" style="display:inline-flex;align-items:center;font-size:1.5rem;color:#111827;line-height:1;white-space:nowrap">
+    <svg aria-hidden="true" width="26" height="26" viewBox="0 0 28 28" fill="currentColor" style="flex:none">
+        <rect x="1" y="1" width="11.5" height="11.5" rx="3.5"/>
+        <rect x="15.5" y="1" width="11.5" height="11.5" rx="3.5"/>
+        <rect x="1" y="15.5" width="11.5" height="11.5" rx="3.5"/>
+        <path d="M17.2 21.4l3.2 3.2 5.5-6.3" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+        <span aria-hidden="true" class="" style="margin-left:.55em;font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-weight:650;letter-spacing:-.03em">e-ujian<span style="font-weight:500;color:#9ca3af;letter-spacing:-.01em">.com</span></span>
+    </span>
+        </a>
+
+        <nav class="pub-nav-links" aria-label="Navigasi utama">
+                            <a href="#fitur" class="pub-nav-link" data-nav-link>Fitur</a>
+                            <a href="#keamanan" class="pub-nav-link" data-nav-link>Keamanan</a>
+                            <a href="#harga" class="pub-nav-link" data-nav-link>Harga</a>
+                            <a href="#faq" class="pub-nav-link" data-nav-link>FAQ</a>
+                            <a href="https://app.e-ujian.com/panduan" class="pub-nav-link" data-nav-link>Panduan</a>
+                    </nav>
+
+        <div class="pub-nav-actions">
+            <a href="https://app.e-ujian.com/login" class="pub-nav-link">Masuk</a>
+            <a
+    href="https://app.e-ujian.com/register-lembaga"
+    class="ui-btn ui-btn-md ui-btn-primary  hidden md:inline-flex"
+>
+    
+            <span>Daftar lembaga</span>
+    
+    </a>
+            <button type="button" class="pub-nav-toggle" @click="open = !open"
+                    :aria-expanded="open.toString()" aria-controls="pub-nav-panel" aria-label="Menu">
+                <svg x-show="!open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+                <svg x-show="open" x-cloak class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+            </button>
+        </div>
+    </div>
+
+    <div id="pub-nav-panel" class="pub-nav-panel" x-show="open" x-cloak x-transition.opacity.duration.150ms @click.outside="open = false">
+                    <a href="#fitur" class="pub-nav-panel-link" @click="open = false">Fitur</a>
+                    <a href="#keamanan" class="pub-nav-panel-link" @click="open = false">Keamanan</a>
+                    <a href="#harga" class="pub-nav-panel-link" @click="open = false">Harga</a>
+                    <a href="#faq" class="pub-nav-panel-link" @click="open = false">FAQ</a>
+                    <a href="https://app.e-ujian.com/panduan" class="pub-nav-panel-link" @click="open = false">Panduan</a>
+                <a href="https://app.e-ujian.com/jadi-afiliator" class="pub-nav-panel-link">Jadi afiliator</a>
+        <div class="pub-nav-panel-cta">
+            <a
+    href="https://app.e-ujian.com/register-lembaga"
+    class="ui-btn ui-btn-lg ui-btn-primary w-full"
+>
+    
+            <span>Daftar lembaga</span>
+    
+    </a>
+        </div>
+    </div>
+</header>
+    
+    <main>
+            <section class="pub-hero" x-data="{ playing: false, play() { this.playing = true; this.$nextTick(() => this.$refs.video?.play()); } }">
+    <div class="pub-container">
+        <div class="pub-hero-grid pub-hero-center !grid-cols-1">
+            <div>
+                <p class="pub-hero-eyebrow">Dipakai 4.0K+ lembaga</p>
+                <h1 class="pub-hero-title">Aplikasi ujian online CBT tanpa ribet</h1>
+                <p class="pub-hero-desc">
+                    Buat, kelola, dan analisis ujian dalam hitungan menit. Tanpa instalasi rumit, tanpa server mahal. Cukup daftar dan langsung pakai.
+                </p>
+
+                <div class="pub-hero-actions">
+                    <a
+    href="https://app.e-ujian.com/register-lembaga"
+    class="ui-btn ui-btn-lg ui-btn-primary"
+>
+    
+            <span>Coba gratis</span>
+    
+    </a>
+                                            <a
+    href="#fitur"
+    class="ui-btn ui-btn-lg ui-btn-secondary"
+>
+    
+            <span>Lihat fitur</span>
+    
+    </a>
+                                    </div>
+
+                <p class="pub-hero-note">Bonus 50 poin untuk Lembaga baru &middot; tanpa biaya bulanan</p>
+            </div>
+
+                    </div>
+    </div>
+</section>
+
+<div class="pub-container">
+    <dl class="pub-stats">
+        <div><dt>Lembaga</dt><dd>4.0K+</dd></div>
+        <div><dt>Sesi ujian</dt><dd>1.3M+</dd></div>
+        <div><dt>Peserta</dt><dd>5.7M+</dd></div>
+    </dl>
+</div>
+    <section class="pub-tenants" aria-labelledby="tenant-showcase-title">
+        <div class="pub-container">
+            <p class="pub-tenants-title" id="tenant-showcase-title">Sudah menggelar ujian bersama kami</p>
+
+            <div class="pub-tenants-viewport" data-tenant-showcase>
+                <ul class="pub-tenants-track">
+                                            <li>
+                            <a href="https://app.e-ujian.com/smaal-miftah"
+                               class="pub-tenant"
+                               title="SMA Al-Miftah">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/1486-871500708051.webp"
+                                         alt="Logo SMA Al-Miftah"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">SMA Al-Miftah</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://app.e-ujian.com/HmpsTIPS"
+                               class="pub-tenant"
+                               title="Himpunan Mahasiswa Program Studi Tadris Ilmu Pengetahuan Sosial">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/3394-38b7d0045cd6.webp"
+                                         alt="Logo Himpunan Mahasiswa Program Studi Tadris Ilmu Pengetahuan Sosial"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">Himpunan Mahasiswa Program Studi Tadris Ilmu Pengetahuan Sosial</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://app.e-ujian.com/min2demak"
+                               class="pub-tenant"
+                               title="MIN 2 DEMAK">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/210-6fc5f3ada076.webp"
+                                         alt="Logo MIN 2 DEMAK"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">MIN 2 DEMAK</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://app.e-ujian.com/SMPTA"
+                               class="pub-tenant"
+                               title="SMP ADVENT TORAJA">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/4280-1321a4c3c213.webp"
+                                         alt="Logo SMP ADVENT TORAJA"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">SMP ADVENT TORAJA</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://app.e-ujian.com/sman3palu"
+                               class="pub-tenant"
+                               title="SMA Negeri 3 Palu">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/2759-ae0fd597d40e.webp"
+                                         alt="Logo SMA Negeri 3 Palu"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">SMA Negeri 3 Palu</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://app.e-ujian.com/sdkmd-pml"
+                               class="pub-tenant"
+                               title="SDK Mater Dei Pamulang">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/2417-41f9eeb16fa2.webp"
+                                         alt="Logo SDK Mater Dei Pamulang"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">SDK Mater Dei Pamulang</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://app.e-ujian.com/rakitcodeacademy"
+                               class="pub-tenant"
+                               title="RakitCode">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/2433-79af93300bc3.webp"
+                                         alt="Logo RakitCode"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">RakitCode</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://app.e-ujian.com/mts_alfakhriyah"
+                               class="pub-tenant"
+                               title="MTs Al-Fakhriyah">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/3592-be9fa6fea150.webp"
+                                         alt="Logo MTs Al-Fakhriyah"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">MTs Al-Fakhriyah</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://app.e-ujian.com/smks_islam_terisi"
+                               class="pub-tenant"
+                               title="SMKS ISLAM TERISI">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/3742-efe9393cac1c.webp"
+                                         alt="Logo SMKS ISLAM TERISI"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">SMKS ISLAM TERISI</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://app.e-ujian.com/004_min3majalengka"
+                               class="pub-tenant"
+                               title="MIN 3 MAJALENGKA">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/2435-acaf51d8b254.webp"
+                                         alt="Logo MIN 3 MAJALENGKA"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">MIN 3 MAJALENGKA</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://app.e-ujian.com/sukoharjopintar"
+                               class="pub-tenant"
+                               title="Sukoharjo Pintar">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/3170-5b56e5ab93db.webp"
+                                         alt="Logo Sukoharjo Pintar"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">Sukoharjo Pintar</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://app.e-ujian.com/informatikaclp"
+                               class="pub-tenant"
+                               title="MGMP INFORMATIKA &amp; KKA SMA/MA Kab. Cilacap">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/2891-e96cfcc52d3a.webp"
+                                         alt="Logo MGMP INFORMATIKA &amp; KKA SMA/MA Kab. Cilacap"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">MGMP INFORMATIKA &amp; KKA SMA/MA Kab. Cilacap</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://app.e-ujian.com/klinikbelajarprisma"
+                               class="pub-tenant"
+                               title="Klinik Belajar Prisma">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/3157-7ca3449b8f1e.webp"
+                                         alt="Logo Klinik Belajar Prisma"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">Klinik Belajar Prisma</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://app.e-ujian.com/MatriksCompetition"
+                               class="pub-tenant"
+                               title="MATRIKS COMPETITION">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/3235-aab59fe1c6d7.webp"
+                                         alt="Logo MATRIKS COMPETITION"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">MATRIKS COMPETITION</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://app.e-ujian.com/mibustanulhudamorodemak"
+                               class="pub-tenant"
+                               title="MI Bustanul Huda Morodemak">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/1585-c7564f7de4bd.webp"
+                                         alt="Logo MI Bustanul Huda Morodemak"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">MI Bustanul Huda Morodemak</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://app.e-ujian.com/sdn1sakabulin"
+                               class="pub-tenant"
+                               title="SD Negeri 1 Sakabulin">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/3658-695196dd4232.webp"
+                                         alt="Logo SD Negeri 1 Sakabulin"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">SD Negeri 1 Sakabulin</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://app.e-ujian.com/fannavaalfattah"
+                               class="pub-tenant"
+                               title="FANNAVA AL FATTAH">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/1768-e05f9e9c0603.webp"
+                                         alt="Logo FANNAVA AL FATTAH"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">FANNAVA AL FATTAH</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://app.e-ujian.com/super-class"
+                               class="pub-tenant"
+                               title="Super Class">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/2286-6180091517ff.webp"
+                                         alt="Logo Super Class"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">Super Class</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://app.e-ujian.com/medicalfiesta2023_"
+                               class="pub-tenant"
+                               title="Medical Fiesta">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/4683-7be030c71da9.webp"
+                                         alt="Logo Medical Fiesta"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">Medical Fiesta</span>
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://app.e-ujian.com/cogitto_ergosum"
+                               class="pub-tenant"
+                               title="Cogitto Ergo Sum">
+                                <span class="pub-tenant-logo">
+                                    <img src="https://d2dro6vj45qr65.cloudfront.net/showcase/1940-5dd9382580b5.webp"
+                                         alt="Logo Cogitto Ergo Sum"
+                                         width="48" height="48"
+                                         loading="lazy" decoding="async">
+                                </span>
+                                <span class="pub-tenant-name">Cogitto Ergo Sum</span>
+                            </a>
+                        </li>
+                                    </ul>
+            </div>
+        </div>
+    </section>
+    <section class="pub-section pub-section-alt" id="cara-kerja">
+    <div class="pub-container">
+        <div class="pub-section-head">
+            <h2 class="pub-h2">Cara kerja</h2>
+            <p class="pub-lead">Dari daftar sampai ujian berjalan, hanya tiga langkah.</p>
+        </div>
+
+        <ol class="pub-grid-3">
+                            <li class="ui-card p-5">
+                    <span class="pub-step-no">1</span>
+                    <h3 class="mt-4 text-base font-semibold text-gray-900">Daftar lembaga</h3>
+                    <p class="mt-1.5 text-sm text-gray-600">Buat akun lembaga Anda dalam beberapa menit. Gratis, tanpa kartu kredit.</p>
+                </li>
+                            <li class="ui-card p-5">
+                    <span class="pub-step-no">2</span>
+                    <h3 class="mt-4 text-base font-semibold text-gray-900">Siapkan soal dan peserta</h3>
+                    <p class="mt-1.5 text-sm text-gray-600">Import soal dari dokumen atau buat dengan bantuan AI, lalu masukkan daftar peserta.</p>
+                </li>
+                            <li class="ui-card p-5">
+                    <span class="pub-step-no">3</span>
+                    <h3 class="mt-4 text-base font-semibold text-gray-900">Jalankan ujian</h3>
+                    <p class="mt-1.5 text-sm text-gray-600">Peserta mengerjakan dari HP atau laptop. Anda membayar poin sesuai jumlah peserta.</p>
+                </li>
+                    </ol>
+    </div>
+</section>
+    <section class="pub-section" id="fitur">
+    <div class="pub-container">
+        <div class="pub-section-head">
+            <h2 class="pub-h2">Satu aplikasi ujian online, dari persiapan sampai hasil</h2>
+            <p class="pub-lead">Semua yang dibutuhkan untuk menggelar ujian online ada di satu tempat, termasuk bantuan AI untuk membuat dan mengoreksi soal.</p>
+        </div>
+
+        <div class="pub-stages">
+                            <div class="ui-card flex flex-col overflow-hidden">
+                    <div class="pub-stage-head">
+                        <span class="pub-num pub-num-solid">01</span>
+                        <div>
+                            <h3 class="text-base font-semibold text-gray-900">Persiapan</h3>
+                            <p class="text-sm text-gray-500">Soal, Peserta, dan jadwal siap sebelum hari ujian.</p>
+                        </div>
+                    </div>
+                    <ul class="pub-stage-list flex-1">
+                                                    <li>
+                                <h4 class="pub-stage-title">
+                                    Bank soal dan import
+                                                                    </h4>
+                                <p class="pub-stage-desc">Import dari Word, Excel, atau PDF.</p>
+                            </li>
+                                                    <li>
+                                <h4 class="pub-stage-title">
+                                    Generate soal
+                                                                            <span class="ui-badge ui-badge-neutral">AI</span>
+                                                                    </h4>
+                                <p class="pub-stage-desc">Soal dan pembahasan dalam hitungan detik.</p>
+                            </li>
+                                                    <li>
+                                <h4 class="pub-stage-title">
+                                    Registrasi online
+                                                                    </h4>
+                                <p class="pub-stage-desc">Peserta mendaftar sendiri lewat portal Lembaga.</p>
+                            </li>
+                                                    <li>
+                                <h4 class="pub-stage-title">
+                                    Jadwal timeline
+                                                                    </h4>
+                                <p class="pub-stage-desc">Semua sesi dalam satu linimasa.</p>
+                            </li>
+                                                    <li>
+                                <h4 class="pub-stage-title">
+                                    Integrasi API
+                                                                    </h4>
+                                <p class="pub-stage-desc">Tambah Peserta, buat sesi, dan tarik hasil dari sistem Anda sendiri.</p>
+                            </li>
+                                            </ul>
+                    <div class="border-t border-gray-200 px-5 py-3">
+                        <a href="#soal" class="pub-link">Tipe soal dan mode ujian &rarr;</a>
+                    </div>
+                </div>
+                            <div class="ui-card flex flex-col overflow-hidden">
+                    <div class="pub-stage-head">
+                        <span class="pub-num pub-num-solid">02</span>
+                        <div>
+                            <h3 class="text-base font-semibold text-gray-900">Pelaksanaan</h3>
+                            <p class="text-sm text-gray-500">Ujian berjalan aman dan bisa dikendalikan dari satu layar.</p>
+                        </div>
+                    </div>
+                    <ul class="pub-stage-list flex-1">
+                                                    <li>
+                                <h4 class="pub-stage-title">
+                                    Monitoring live
+                                                                    </h4>
+                                <p class="pub-stage-desc">Status setiap Peserta secara real-time.</p>
+                            </li>
+                                                    <li>
+                                <h4 class="pub-stage-title">
+                                    Keamanan berlapis
+                                                                    </h4>
+                                <p class="pub-stage-desc">Safe Exam Browser, token, kamera pemantau.</p>
+                            </li>
+                                                    <li>
+                                <h4 class="pub-stage-title">
+                                    Kendali satu klik
+                                                                    </h4>
+                                <p class="pub-stage-desc">Tambah waktu, jeda, reset login.</p>
+                            </li>
+                                                    <li>
+                                <h4 class="pub-stage-title">
+                                    Remedial dan susulan
+                                                                    </h4>
+                                <p class="pub-stage-desc">Langsung dari daftar Peserta yang belum lulus.</p>
+                            </li>
+                                            </ul>
+                    <div class="border-t border-gray-200 px-5 py-3">
+                        <a href="#keamanan" class="pub-link">Keamanan dan pengawasan &rarr;</a>
+                    </div>
+                </div>
+                            <div class="ui-card flex flex-col overflow-hidden">
+                    <div class="pub-stage-head">
+                        <span class="pub-num pub-num-solid">03</span>
+                        <div>
+                            <h3 class="text-base font-semibold text-gray-900">Hasil</h3>
+                            <p class="text-sm text-gray-500">Nilai, laporan, dan sertifikat tersedia begitu ujian selesai.</p>
+                        </div>
+                    </div>
+                    <ul class="pub-stage-list flex-1">
+                                                    <li>
+                                <h4 class="pub-stage-title">
+                                    Koreksi otomatis
+                                                                            <span class="ui-badge ui-badge-neutral">AI</span>
+                                                                    </h4>
+                                <p class="pub-stage-desc">Esai dibantu AI, guru tinggal meninjau.</p>
+                            </li>
+                                                    <li>
+                                <h4 class="pub-stage-title">
+                                    Laporan lengkap
+                                                                    </h4>
+                                <p class="pub-stage-desc">Rekap nilai, LJK, analisis butir soal.</p>
+                            </li>
+                                                    <li>
+                                <h4 class="pub-stage-title">
+                                    Sertifikat terverifikasi
+                                                                    </h4>
+                                <p class="pub-stage-desc">Terbit massal, dicek lewat QR code.</p>
+                            </li>
+                                                    <li>
+                                <h4 class="pub-stage-title">
+                                    Pengumuman dan livescore
+                                                                    </h4>
+                                <p class="pub-stage-desc">Nilai, kelulusan, dan peringkat real-time.</p>
+                            </li>
+                                            </ul>
+                    <div class="border-t border-gray-200 px-5 py-3">
+                        <a href="#hasil" class="pub-link">Laporan, sertifikat, dan livescore &rarr;</a>
+                    </div>
+                </div>
+                    </div>
+    </div>
+</section>
+    <section class="pub-section pub-section-alt" id="keamanan">
+    <div class="pub-container">
+        <div class="pub-section-head">
+            <h2 class="pub-h2">Ujian aman, terpantau dari awal sampai akhir</h2>
+            <p class="pub-lead">Lapisan pengamanan bisa dipilih per sesi, dari ulangan harian yang longgar sampai tes seleksi yang ketat.</p>
+        </div>
+
+        <div class="grid gap-4 lg:grid-cols-2">
+                            <div class="ui-card p-5 sm:p-6">
+                    <h3 class="text-base font-semibold text-gray-900">Mencegah kecurangan</h3>
+                    <p class="mt-1 text-sm text-gray-500">Aktifkan sesuai kebutuhan di setiap sesi ujian.</p>
+                    <ul class="pub-checklist mt-5">
+                                                    <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                                <span class="text-sm text-gray-800">Safe Exam Browser</span>
+                            </li>
+                                                    <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                                <span class="text-sm text-gray-800">Browser ujian Android</span>
+                            </li>
+                                                    <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                                <span class="text-sm text-gray-800">Batasi browser dan perangkat</span>
+                            </li>
+                                                    <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                                <span class="text-sm text-gray-800">Token masuk</span>
+                            </li>
+                                                    <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                                <span class="text-sm text-gray-800">Blokir saat keluar halaman</span>
+                            </li>
+                                                    <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                                <span class="text-sm text-gray-800">Kamera pemantau</span>
+                            </li>
+                                                    <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                                <span class="text-sm text-gray-800">Soal dan jawaban diacak</span>
+                            </li>
+                                            </ul>
+                </div>
+                            <div class="ui-card p-5 sm:p-6">
+                    <h3 class="text-base font-semibold text-gray-900">Memantau dan mengendalikan</h3>
+                    <p class="mt-1 text-sm text-gray-500">Masalah di tengah ujian selesai tanpa menghentikan ujian.</p>
+                    <ul class="pub-checklist mt-5">
+                                                    <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                                <span class="text-sm text-gray-800">Monitoring live</span>
+                            </li>
+                                                    <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                                <span class="text-sm text-gray-800">Ruang pengawasan</span>
+                            </li>
+                                                    <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                                <span class="text-sm text-gray-800">Tambah waktu dan jeda</span>
+                            </li>
+                                                    <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                                <span class="text-sm text-gray-800">Reset login dan buka blokir</span>
+                            </li>
+                                                    <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                                <span class="text-sm text-gray-800">Timer berhenti saat offline</span>
+                            </li>
+                                            </ul>
+                </div>
+                    </div>
+    </div>
+</section>
+    <section class="pub-section" id="soal">
+    <div class="pub-container">
+        <div class="pub-section-head">
+            <h2 class="pub-h2">Tipe soal dan mode ujian</h2>
+            <p class="pub-lead">Satu bank soal untuk ulangan harian, tryout, tes seleksi, sampai psikotes.</p>
+        </div>
+
+        <ol class="pub-qtypes">
+                            <li class="pub-qtype">
+                    <span class="pub-num">01</span>
+                    <span class="text-sm font-medium text-gray-900">Pilihan ganda</span>
+                </li>
+                            <li class="pub-qtype">
+                    <span class="pub-num">02</span>
+                    <span class="text-sm font-medium text-gray-900">Pilihan ganda kompleks</span>
+                </li>
+                            <li class="pub-qtype">
+                    <span class="pub-num">03</span>
+                    <span class="text-sm font-medium text-gray-900">Benar/salah</span>
+                </li>
+                            <li class="pub-qtype">
+                    <span class="pub-num">04</span>
+                    <span class="text-sm font-medium text-gray-900">Menjodohkan</span>
+                </li>
+                            <li class="pub-qtype">
+                    <span class="pub-num">05</span>
+                    <span class="text-sm font-medium text-gray-900">Mengurutkan</span>
+                </li>
+                            <li class="pub-qtype">
+                    <span class="pub-num">06</span>
+                    <span class="text-sm font-medium text-gray-900">Isian</span>
+                </li>
+                            <li class="pub-qtype">
+                    <span class="pub-num">07</span>
+                    <span class="text-sm font-medium text-gray-900">Jawaban singkat</span>
+                </li>
+                            <li class="pub-qtype">
+                    <span class="pub-num">08</span>
+                    <span class="text-sm font-medium text-gray-900">Esai</span>
+                </li>
+                            <li class="pub-qtype">
+                    <span class="pub-num">09</span>
+                    <span class="text-sm font-medium text-gray-900">Jawaban audio</span>
+                </li>
+                    </ol>
+
+        <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                            <div class="ui-card p-5">
+                    <div class="flex items-center justify-between gap-2">
+                        <h3 class="text-base font-semibold text-gray-900">Reguler</h3>
+                                            </div>
+                    <p class="mt-1 text-sm text-gray-600">Ulangan, PTS, dan PAS.</p>
+                </div>
+                            <div class="ui-card p-5">
+                    <div class="flex items-center justify-between gap-2">
+                        <h3 class="text-base font-semibold text-gray-900">CAT</h3>
+                                                    <span class="ui-badge ui-badge-neutral">Add-on</span>
+                                            </div>
+                    <p class="mt-1 text-sm text-gray-600">Tes adaptif untuk seleksi dan tryout.</p>
+                </div>
+                            <div class="ui-card p-5">
+                    <div class="flex items-center justify-between gap-2">
+                        <h3 class="text-base font-semibold text-gray-900">Soal PDF</h3>
+                                            </div>
+                    <p class="mt-1 text-sm text-gray-600">Naskah PDF apa adanya, dijawab di layar.</p>
+                </div>
+                            <div class="ui-card p-5">
+                    <div class="flex items-center justify-between gap-2">
+                        <h3 class="text-base font-semibold text-gray-900">Psikotes</h3>
+                                                    <span class="ui-badge ui-badge-neutral">Add-on</span>
+                                            </div>
+                    <p class="mt-1 text-sm text-gray-600">PAPI Kostick, Kraepelin, MBTI, IST, minat karir.</p>
+                </div>
+                    </div>
+    </div>
+</section>
+    <section class="pub-section pub-section-alt" id="hasil">
+    <div class="pub-container">
+        <div class="pub-section-head">
+            <h2 class="pub-h2">Dari pendaftaran sampai sertifikat</h2>
+            <p class="pub-lead">Alur di luar ruang ujian juga sudah tersedia, jadi Lembaga tidak perlu aplikasi lain.</p>
+        </div>
+
+        <div class="pub-grid-3">
+                            <div class="ui-card p-5">
+                    <h3 class="text-base font-semibold text-gray-900">Registrasi online</h3>
+                    <p class="mt-1.5 text-sm text-gray-600">Peserta mendaftar sendiri lewat portal Lembaga dan langsung terdaftar di sesi ujian.</p>
+                </div>
+                            <div class="ui-card p-5">
+                    <h3 class="text-base font-semibold text-gray-900">Pengumuman dan livescore</h3>
+                    <p class="mt-1.5 text-sm text-gray-600">Umumkan nilai atau kelulusan, dan tampilkan papan peringkat real-time lewat tautan publik.</p>
+                </div>
+                            <div class="ui-card p-5">
+                    <h3 class="text-base font-semibold text-gray-900">Sertifikat otomatis</h3>
+                    <p class="mt-1.5 text-sm text-gray-600">Desain sekali, terbit massal, dan keasliannya bisa dicek lewat QR code.</p>
+                </div>
+                    </div>
+
+        <div class="ui-card mt-4 p-5">
+            <h3 class="text-base font-semibold text-gray-900">Laporan yang langsung tersedia</h3>
+            <ol class="pub-qtypes mt-4">
+                                    <li class="pub-qtype">
+                        <span class="pub-num">01</span>
+                        <span class="text-sm font-medium text-gray-900">Rekap nilai</span>
+                    </li>
+                                    <li class="pub-qtype">
+                        <span class="pub-num">02</span>
+                        <span class="text-sm font-medium text-gray-900">Cetak LJK</span>
+                    </li>
+                                    <li class="pub-qtype">
+                        <span class="pub-num">03</span>
+                        <span class="text-sm font-medium text-gray-900">Analisis butir soal</span>
+                    </li>
+                                    <li class="pub-qtype">
+                        <span class="pub-num">04</span>
+                        <span class="text-sm font-medium text-gray-900">Capaian indikator</span>
+                    </li>
+                                    <li class="pub-qtype">
+                        <span class="pub-num">05</span>
+                        <span class="text-sm font-medium text-gray-900">Rekap jawaban</span>
+                    </li>
+                                    <li class="pub-qtype">
+                        <span class="pub-num">06</span>
+                        <span class="text-sm font-medium text-gray-900">Presensi dan berita acara</span>
+                    </li>
+                                    <li class="pub-qtype">
+                        <span class="pub-num">07</span>
+                        <span class="text-sm font-medium text-gray-900">Konversi skor</span>
+                    </li>
+                                    <li class="pub-qtype">
+                        <span class="pub-num">08</span>
+                        <span class="text-sm font-medium text-gray-900">Laporan psikotes</span>
+                    </li>
+                            </ol>
+        </div>
+    </div>
+</section>
+    <section class="pub-section" id="untuk-siapa">
+    <div class="pub-container">
+        <div class="pub-section-head">
+            <h2 class="pub-h2">Dipakai berbagai jenis Lembaga</h2>
+            <p class="pub-lead">Fitur yang sama, disusun sesuai cara Lembaga Anda menggelar ujian.</p>
+        </div>
+
+        <div class="pub-segments">
+                            <div class="pub-segment">
+                    <h3 class="pub-segment-name">Sekolah dan madrasah</h3>
+                    <p class="text-sm text-gray-600">Ulangan harian, PTS, PAS, dan ujian sekolah dari HP atau laptop siswa.</p>
+                </div>
+                            <div class="pub-segment">
+                    <h3 class="pub-segment-name">Perguruan tinggi</h3>
+                    <p class="text-sm text-gray-600">UTS, UAS, dan seleksi mahasiswa baru untuk ribuan Peserta dalam satu jadwal.</p>
+                </div>
+                            <div class="pub-segment">
+                    <h3 class="pub-segment-name">Bimbel dan tryout</h3>
+                    <p class="text-sm text-gray-600">Tryout rutin dengan peringkat yang langsung terlihat dan pembahasan untuk Peserta.</p>
+                </div>
+                            <div class="pub-segment">
+                    <h3 class="pub-segment-name">Rekrutmen dan psikotes</h3>
+                    <p class="text-sm text-gray-600">Tes kemampuan dan psikotes calon karyawan dalam satu platform, tanpa kertas.</p>
+                </div>
+                            <div class="pub-segment">
+                    <h3 class="pub-segment-name">Pelatihan dan sertifikasi</h3>
+                    <p class="text-sm text-gray-600">Uji kompetensi peserta pelatihan, lalu terbitkan sertifikat yang bisa diverifikasi.</p>
+                </div>
+                    </div>
+    </div>
+</section>
+    <section class="pub-section pub-section-alt" id="asisten-ai">
+    <div class="pub-container">
+        <div class="grid gap-10 lg:grid-cols-2 lg:gap-14">
+            <div>
+                <span class="ui-badge ui-badge-neutral">Baru</span>
+                <h2 class="pub-h2 mt-3">Kelola ujian lewat obrolan dengan asisten AI</h2>
+                <p class="pub-lead">E-Ujian terhubung lewat MCP ke Claude, ChatGPT, Cursor, VS Code, dan asisten AI lain yang mendukung MCP. Pekerjaan yang biasanya butuh beberapa menu cukup diminta dalam satu kalimat.</p>
+
+                <ol class="mt-8 space-y-5">
+                                            <li class="flex gap-3">
+                            <span class="pub-num pub-num-solid">1</span>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-900">Hubungkan</p>
+                                <p class="mt-0.5 text-sm text-gray-600">Tambahkan e-ujian sebagai konektor MCP di asisten AI Anda dengan alamat <code class="pub-code">https://app.e-ujian.com/mcp</code>, lalu masuk dengan akun admin Lembaga.</p>
+                            </div>
+                        </li>
+                                            <li class="flex gap-3">
+                            <span class="pub-num pub-num-solid">2</span>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-900">Minta dengan bahasa biasa</p>
+                                <p class="mt-0.5 text-sm text-gray-600">Tanyakan rekap nilai, cari Peserta, buat paket soal, atur jadwal, atau siapkan remedial.</p>
+                            </div>
+                        </li>
+                                            <li class="flex gap-3">
+                            <span class="pub-num pub-num-solid">3</span>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-900">Tinjau, lalu konfirmasi</p>
+                                <p class="mt-0.5 text-sm text-gray-600">Setiap perubahan data ditampilkan sebagai pratinjau dan baru disimpan setelah Anda setuju.</p>
+                            </div>
+                        </li>
+                                    </ol>
+
+                <p class="mt-8 border-t border-gray-200 pt-5 text-sm text-gray-600">
+                    Tidak ada perintah untuk menghapus data, dan nilai esai dari AI hanya berupa usulan. Keputusan akhir tetap di tangan Anda.
+                </p>
+            </div>
+
+            <div>
+                <p class="pub-chat-label mb-2">Contoh percakapan</p>
+                <div class="pub-chat">
+                    <p class="pub-chat-user">Siapkan remedial untuk Peserta yang belum lulus di sesi Matematika kemarin.</p>
+                    <div class="pub-chat-bot">
+                        Ada 14 Peserta dengan nilai di bawah KKM. Pratinjau sesi remedial: <strong class="font-semibold text-gray-900">Matematika (remedial)</strong>, Sabtu pukul 08.00, durasi 60 menit, paket soal yang sama. Simpan?
+                    </div>
+                    <p class="pub-chat-user">Ya, simpan.</p>
+                    <div class="pub-chat-bot">Sesi remedial sudah dibuat dan 14 Peserta sudah terdaftar.</div>
+                </div>
+
+                <p class="pub-chat-label mb-2 mt-6">Permintaan lain yang bisa dicoba</p>
+                <ul class="pub-prompts !mt-0">
+                                            <li>&ldquo;Peserta mana yang terindikasi curang di sesi IPA jam 9 tadi?&rdquo;</li>
+                                            <li>&ldquo;Buatkan paket 20 soal pilihan ganda tentang sistem pencernaan untuk kelas 8.&rdquo;</li>
+                                    </ul>
+            </div>
+        </div>
+    </div>
+</section>
+    <section class="pub-section" id="harga">
+    <div class="pub-container">
+        <div class="pub-section-head pub-section-head-center">
+            <h2 class="pub-h2">Bayar hanya saat ujian</h2>
+            <p class="pub-lead">Tanpa biaya bulanan, tanpa langganan. Poin tidak hangus dan akun tetap aktif meski sedang tidak ada ujian.</p>
+        </div>
+
+        <div class="pub-formula">
+                                            <div class="ui-card p-5 text-center">
+                    <div class="text-base font-semibold text-gray-900">Jumlah peserta</div>
+                    <div class="mt-1 text-sm text-gray-500">yang mengikuti ujian</div>
+                </div>
+                                                <span class="pub-formula-op" aria-hidden="true">×</span>
+                                <div class="ui-card p-5 text-center">
+                    <div class="text-base font-semibold text-gray-900">Jumlah hari ujian</div>
+                    <div class="mt-1 text-sm text-gray-500">hari pelaksanaan ujian</div>
+                </div>
+                                                <span class="pub-formula-op" aria-hidden="true">=</span>
+                                <div class="ui-card p-5 text-center bg-gray-50">
+                    <div class="text-base font-semibold text-gray-900">Total poin</div>
+                    <div class="mt-1 text-sm text-gray-500">yang digunakan</div>
+                </div>
+                    </div>
+
+                    <div class="pub-price">
+                <p class="text-sm text-gray-500">Harga 1 poin mulai dari</p>
+                <p class="pub-price-value">Rp270</p>
+                <p class="text-sm text-gray-600">1 poin = 1 Peserta untuk 1 hari ujian, berapa pun mata pelajarannya.</p>
+                <p class="mt-3 text-sm text-gray-600">
+                    Lembaga baru mendapat <strong class="font-semibold text-gray-900">bonus 50 poin</strong>.
+                                            Sekolah bisa membayar dengan dana BOS lewat <a href="https://siplah.tokoladang.co.id/m/pt-doovera-teknologi-indonesia.104217?page=1&amp;etalase=-1" class="pub-link" target="_blank" rel="noopener noreferrer">SIPLah</a>.
+                                    </p>
+            </div>
+        
+        <div class="mt-8 text-center">
+            <a
+    href="https://app.e-ujian.com/register-lembaga"
+    class="ui-btn ui-btn-lg ui-btn-primary"
+>
+    
+            <span>Mulai tanpa biaya</span>
+    
+    </a>
+        </div>
+    </div>
+</section>
+    <section class="pub-section pub-section-alt" id="testimoni">
+    <div class="pub-container">
+        <div class="pub-section-head">
+            <h2 class="pub-h2">Kata mereka yang sudah memakai</h2>
+            <p class="pub-lead">Ribuan lembaga telah beralih ke E-Ujian dan merasakan ujian online tanpa ribet.</p>
+        </div>
+
+        <div class="testimonials-carousel" data-testimonial-count="10">
+            <button type="button" class="testimonial-nav testimonial-nav-prev" aria-label="Sebelumnya">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+
+            <div class="testimonials-track" role="region" aria-label="Testimoni pengguna">
+                                <div class="testimonial-card ui-card">
+                    <div class="testimonial-rating" aria-label="Rating 5 dari 5">
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                            </div>
+
+                    <p class="testimonial-content">"Sejak menggunakan e-ujian.com di madrasah kami, pengelolaan ujian berbasis komputer menjadi jauh lebih praktis dan terstruktur. Proses impor bank soal, pengaturan jadwal, hingga rekapitulasi nilai otomatis setelah siswa selesai mengerjakan benar-benar memangkas waktu kerja panitia dan proktor. Servernya sangat stabil bahkan saat digunakan serentak, serta antarmukanya mudah dipahami oleh guru maupun siswa. Sangat membantu dalam mendukung digitalisasi evaluasi pembelajaran."</p>
+
+                    <button type="button" class="testimonial-readmore"
+                        data-content="Sejak menggunakan e-ujian.com di madrasah kami, pengelolaan ujian berbasis komputer menjadi jauh lebih praktis dan terstruktur. Proses impor bank soal, pengaturan jadwal, hingga rekapitulasi nilai otomatis setelah siswa selesai mengerjakan benar-benar memangkas waktu kerja panitia dan proktor. Servernya sangat stabil bahkan saat digunakan serentak, serta antarmukanya mudah dipahami oleh guru maupun siswa. Sangat membantu dalam mendukung digitalisasi evaluasi pembelajaran."
+                        data-rating="5"
+                        data-initial="M"
+                        data-name="MANJARINAL HASIBUAN, S.Pd."
+                        data-position="Admin Website"
+                        data-tenant="PONPES DARUSSHOUFIYAH"
+                        hidden>
+                        Baca selengkapnya
+                    </button>
+
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">M</div>
+                        <div class="min-w-0">
+                            <div class="testimonial-name">MANJARINAL HASIBUAN, S.Pd.</div>
+                                                            <div class="testimonial-position">Admin Website</div>
+                                                        <div class="testimonial-tenant">PONPES DARUSSHOUFIYAH</div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="testimonial-card ui-card">
+                    <div class="testimonial-rating" aria-label="Rating 5 dari 5">
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                            </div>
+
+                    <p class="testimonial-content">"Platform e-ujian.com sangat membantu dalam pelaksanaan evaluasi pelatihan PNS di lingkungan Sekretariat Jenderal DPR RI. Sistem yang mudah digunakan, tampilan yang informatif, serta proses pelaksanaan ujian yang cepat dan terstruktur membuat peserta maupun penyelenggara dapat menjalankan kegiatan dengan lebih efektif dan efisien. e-ujian.com menjadi solusi digital yang mendukung proses pembelajaran dan evaluasi secara modern"</p>
+
+                    <button type="button" class="testimonial-readmore"
+                        data-content="Platform e-ujian.com sangat membantu dalam pelaksanaan evaluasi pelatihan PNS di lingkungan Sekretariat Jenderal DPR RI. Sistem yang mudah digunakan, tampilan yang informatif, serta proses pelaksanaan ujian yang cepat dan terstruktur membuat peserta maupun penyelenggara dapat menjalankan kegiatan dengan lebih efektif dan efisien. e-ujian.com menjadi solusi digital yang mendukung proses pembelajaran dan evaluasi secara modern"
+                        data-rating="5"
+                        data-initial="V"
+                        data-name="Varary M. C."
+                        data-position="Widyaiswara Ahli Pertama"
+                        data-tenant="Sekretariat Jenderal DPR RI"
+                        hidden>
+                        Baca selengkapnya
+                    </button>
+
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">V</div>
+                        <div class="min-w-0">
+                            <div class="testimonial-name">Varary M. C.</div>
+                                                            <div class="testimonial-position">Widyaiswara Ahli Pertama</div>
+                                                        <div class="testimonial-tenant">Sekretariat Jenderal DPR RI</div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="testimonial-card ui-card">
+                    <div class="testimonial-rating" aria-label="Rating 5 dari 5">
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                            </div>
+
+                    <p class="testimonial-content">"Saya sangat enjoy menggunakan E-Ujian ini karna sangat fleksibel, sekolah tidak dibebankan dengan langganan bulanan agar fitur bisa digunakan, tapi E-Ujian menyediakan sistem poin, yang sangat murah sekali. 1 poin untuk 1 siswa per hari, tidak di hitung per sesi ujian atau per mapel. Fitur ini yang sangat memudahkan sekolah."</p>
+
+                    <button type="button" class="testimonial-readmore"
+                        data-content="Saya sangat enjoy menggunakan E-Ujian ini karna sangat fleksibel, sekolah tidak dibebankan dengan langganan bulanan agar fitur bisa digunakan, tapi E-Ujian menyediakan sistem poin, yang sangat murah sekali. 1 poin untuk 1 siswa per hari, tidak di hitung per sesi ujian atau per mapel. Fitur ini yang sangat memudahkan sekolah."
+                        data-rating="5"
+                        data-initial="I"
+                        data-name="I******r M****d"
+                        data-position="Admin IT"
+                        data-tenant="SMA Integral Hidayatullah Batam"
+                        hidden>
+                        Baca selengkapnya
+                    </button>
+
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">I</div>
+                        <div class="min-w-0">
+                            <div class="testimonial-name">I******r M****d</div>
+                                                            <div class="testimonial-position">Admin IT</div>
+                                                        <div class="testimonial-tenant">SMA Integral Hidayatullah Batam</div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="testimonial-card ui-card">
+                    <div class="testimonial-rating" aria-label="Rating 5 dari 5">
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                            </div>
+
+                    <p class="testimonial-content">"aplikasi ini bagus untuk ulangan, uts, uas bahkan ujian kelas 9.. kalau anda kendala langsung direspon. mantap"</p>
+
+                    <button type="button" class="testimonial-readmore"
+                        data-content="aplikasi ini bagus untuk ulangan, uts, uas bahkan ujian kelas 9.. kalau anda kendala langsung direspon. mantap"
+                        data-rating="5"
+                        data-initial="N"
+                        data-name="N*******h"
+                        data-position="kepala sekolah"
+                        data-tenant="SMP ISLAM YKS"
+                        hidden>
+                        Baca selengkapnya
+                    </button>
+
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">N</div>
+                        <div class="min-w-0">
+                            <div class="testimonial-name">N*******h</div>
+                                                            <div class="testimonial-position">kepala sekolah</div>
+                                                        <div class="testimonial-tenant">SMP ISLAM YKS</div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="testimonial-card ui-card">
+                    <div class="testimonial-rating" aria-label="Rating 5 dari 5">
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                            </div>
+
+                    <p class="testimonial-content">"&quot;Pengalaman menggunakan E-Ujian sangat menyenangkan dan lancar. Tampilan antarmukanya sederhana sehingga mudah dipahami, dan pengerjaan soal berjalan stabil tanpa kendala teknis."</p>
+
+                    <button type="button" class="testimonial-readmore"
+                        data-content="&quot;Pengalaman menggunakan E-Ujian sangat menyenangkan dan lancar. Tampilan antarmukanya sederhana sehingga mudah dipahami, dan pengerjaan soal berjalan stabil tanpa kendala teknis."
+                        data-rating="5"
+                        data-initial="E"
+                        data-name="E**C K*******N"
+                        data-position="Wakasek Kurikulum"
+                        data-tenant="SMP Negeri 2 Cibadak"
+                        hidden>
+                        Baca selengkapnya
+                    </button>
+
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">E</div>
+                        <div class="min-w-0">
+                            <div class="testimonial-name">E**C K*******N</div>
+                                                            <div class="testimonial-position">Wakasek Kurikulum</div>
+                                                        <div class="testimonial-tenant">SMP Negeri 2 Cibadak</div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="testimonial-card ui-card">
+                    <div class="testimonial-rating" aria-label="Rating 5 dari 5">
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                            </div>
+
+                    <p class="testimonial-content">"Penggunaan aplikasi e-Ujian sangat membantu kelancaran pelaksanaan asesmen di madrasah kami. Proses input bank soal, pengaturan jadwal, hingga pemantauan peserta secara langsung berjalan praktis dan stabil tanpa kendala teknis yang berarti."</p>
+
+                    <button type="button" class="testimonial-readmore"
+                        data-content="Penggunaan aplikasi e-Ujian sangat membantu kelancaran pelaksanaan asesmen di madrasah kami. Proses input bank soal, pengaturan jadwal, hingga pemantauan peserta secara langsung berjalan praktis dan stabil tanpa kendala teknis yang berarti."
+                        data-rating="5"
+                        data-initial="M"
+                        data-name="MA MIFTAHUL HUDA SUNGAI LUAR"
+                        data-position="Admin"
+                        data-tenant="MA MIFTAHUL HUDA"
+                        hidden>
+                        Baca selengkapnya
+                    </button>
+
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">M</div>
+                        <div class="min-w-0">
+                            <div class="testimonial-name">MA MIFTAHUL HUDA SUNGAI LUAR</div>
+                                                            <div class="testimonial-position">Admin</div>
+                                                        <div class="testimonial-tenant">MA MIFTAHUL HUDA</div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="testimonial-card ui-card">
+                    <div class="testimonial-rating" aria-label="Rating 5 dari 5">
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                            </div>
+
+                    <p class="testimonial-content">"Testimoni Penggunaan Aplikasi E-Ujian
+
+Aplikasi E-Ujian merupakan sebuah inovasi digital yang sangat membantu dalam pelaksanaan asesmen di madrasah. Dengan adanya aplikasi ini, proses pelaksanaan ujian menjadi lebih praktis, efektif, terstruktur, dan mudah dipantau.
+
+Berbagai fitur yang tersedia, mulai dari pengelolaan peserta, pengaturan sesi ujian, pembagian token, hingga pemantauan aktivitas peserta secara real time, sangat memudahkan tugas panitia, pengawas, maupun guru mata pelajaran.
+
+Salah satu keunggulan yang sangat kami rasakan adalah kemudahan dalam mengontrol jalannya ujian. Pengawas dapat memastikan peserta mengikuti sesi yang tepat, sementara guru mata pelajaran juga dapat memantau pelaksanaan ujian secara langsung tanpa harus selalu berada di dalam ruang ujian.
+
+Selain menghemat waktu dan tenaga, aplikasi ini juga membantu mengurangi penggunaan kertas serta menjadikan administrasi asesmen lebih tertib dan efisien."</p>
+
+                    <button type="button" class="testimonial-readmore"
+                        data-content="Testimoni Penggunaan Aplikasi E-Ujian
+
+Aplikasi E-Ujian merupakan sebuah inovasi digital yang sangat membantu dalam pelaksanaan asesmen di madrasah. Dengan adanya aplikasi ini, proses pelaksanaan ujian menjadi lebih praktis, efektif, terstruktur, dan mudah dipantau.
+
+Berbagai fitur yang tersedia, mulai dari pengelolaan peserta, pengaturan sesi ujian, pembagian token, hingga pemantauan aktivitas peserta secara real time, sangat memudahkan tugas panitia, pengawas, maupun guru mata pelajaran.
+
+Salah satu keunggulan yang sangat kami rasakan adalah kemudahan dalam mengontrol jalannya ujian. Pengawas dapat memastikan peserta mengikuti sesi yang tepat, sementara guru mata pelajaran juga dapat memantau pelaksanaan ujian secara langsung tanpa harus selalu berada di dalam ruang ujian.
+
+Selain menghemat waktu dan tenaga, aplikasi ini juga membantu mengurangi penggunaan kertas serta menjadikan administrasi asesmen lebih tertib dan efisien."
+                        data-rating="5"
+                        data-initial="S"
+                        data-name="SUBHAN HUSAIN"
+                        data-position="Waka Kurikulum Madrasah"
+                        data-tenant="Madrasah Darunnajah Saiti"
+                        hidden>
+                        Baca selengkapnya
+                    </button>
+
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">S</div>
+                        <div class="min-w-0">
+                            <div class="testimonial-name">SUBHAN HUSAIN</div>
+                                                            <div class="testimonial-position">Waka Kurikulum Madrasah</div>
+                                                        <div class="testimonial-tenant">Madrasah Darunnajah Saiti</div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="testimonial-card ui-card">
+                    <div class="testimonial-rating" aria-label="Rating 5 dari 5">
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                            </div>
+
+                    <p class="testimonial-content">"Bagus dan sangat membantu"</p>
+
+                    <button type="button" class="testimonial-readmore"
+                        data-content="Bagus dan sangat membantu"
+                        data-rating="5"
+                        data-initial="M"
+                        data-name="M*****D W***U A*I"
+                        data-position="Pelajar"
+                        data-tenant="SMK TARUNA KRADENAN"
+                        hidden>
+                        Baca selengkapnya
+                    </button>
+
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">M</div>
+                        <div class="min-w-0">
+                            <div class="testimonial-name">M*****D W***U A*I</div>
+                                                            <div class="testimonial-position">Pelajar</div>
+                                                        <div class="testimonial-tenant">SMK TARUNA KRADENAN</div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="testimonial-card ui-card">
+                    <div class="testimonial-rating" aria-label="Rating 5 dari 5">
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                            </div>
+
+                    <p class="testimonial-content">"Memudahkan Asesmen di MIN 5 Demak"</p>
+
+                    <button type="button" class="testimonial-readmore"
+                        data-content="Memudahkan Asesmen di MIN 5 Demak"
+                        data-rating="5"
+                        data-initial="S"
+                        data-name="Samsul Hadi"
+                        data-position="Kepala Madrasah"
+                        data-tenant="MIN 5 Demak"
+                        hidden>
+                        Baca selengkapnya
+                    </button>
+
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">S</div>
+                        <div class="min-w-0">
+                            <div class="testimonial-name">Samsul Hadi</div>
+                                                            <div class="testimonial-position">Kepala Madrasah</div>
+                                                        <div class="testimonial-tenant">MIN 5 Demak</div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="testimonial-card ui-card">
+                    <div class="testimonial-rating" aria-label="Rating 5 dari 5">
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                    <svg class="" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                            </div>
+
+                    <p class="testimonial-content">"Aplikasi E-Ujian Sangat Membantu Lembaga dalam Melaksanakan Ujian Kompetensi Bagi Guru-guru"</p>
+
+                    <button type="button" class="testimonial-readmore"
+                        data-content="Aplikasi E-Ujian Sangat Membantu Lembaga dalam Melaksanakan Ujian Kompetensi Bagi Guru-guru"
+                        data-rating="5"
+                        data-initial="F"
+                        data-name="Frans Malo"
+                        data-position="Staf Teknis"
+                        data-tenant="Dinas Pendidikan Dan Kebudayaan"
+                        hidden>
+                        Baca selengkapnya
+                    </button>
+
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">F</div>
+                        <div class="min-w-0">
+                            <div class="testimonial-name">Frans Malo</div>
+                                                            <div class="testimonial-position">Staf Teknis</div>
+                                                        <div class="testimonial-tenant">Dinas Pendidikan Dan Kebudayaan</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card testimonial-card-more ui-card">
+                    <p class="testimonial-more-text">Baca pengalaman lembaga lain yang sudah memakai E-Ujian.</p>
+                    <a
+    href="https://app.e-ujian.com/testimoni"
+    class="ui-btn ui-btn-md ui-btn-secondary"
+>
+    
+            <span>Lihat semua testimoni</span>
+    
+    </a>
+                </div>
+            </div>
+
+            <button type="button" class="testimonial-nav testimonial-nav-next" aria-label="Berikutnya">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+        </div>
+
+        <div class="testimonials-dots" role="tablist" aria-label="Navigasi testimoni"></div>
+    </div>
+
+    <div class="testimonial-modal" id="testimonial-modal" aria-hidden="true">
+        <div class="testimonial-modal-overlay" data-testimonial-close></div>
+        <div class="testimonial-modal-box" role="dialog" aria-modal="true" aria-label="Testimoni lengkap">
+            <button type="button" class="testimonial-modal-close" data-testimonial-close aria-label="Tutup">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <div class="testimonial-rating" id="testimonial-modal-rating"></div>
+            <p class="testimonial-modal-content" id="testimonial-modal-content"></p>
+            <div class="testimonial-author">
+                <div class="testimonial-avatar" id="testimonial-modal-avatar"></div>
+                <div class="min-w-0">
+                    <div class="testimonial-name" id="testimonial-modal-name"></div>
+                    <div class="testimonial-position" id="testimonial-modal-position"></div>
+                    <div class="testimonial-tenant" id="testimonial-modal-tenant"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <section class="pub-section" id="faq">
+    <div class="pub-container">
+        <div class="pub-section-head pub-section-head-center">
+            <h2 class="pub-h2">Pertanyaan yang sering diajukan</h2>
+            <p class="pub-lead">Belum menemukan jawabannya? Lihat <a href="https://app.e-ujian.com/panduan" class="pub-link !text-base sm:!text-lg">panduan</a>.</p>
+        </div>
+
+        <div class="pub-faq">
+                            <details>
+                    <summary>
+                        Apa itu E-Ujian?
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    </summary>
+                    <p class="pub-faq-body">E-Ujian adalah aplikasi ujian online (CBT) untuk sekolah, madrasah, perguruan tinggi, bimbel, dan lembaga lain. Peserta mengerjakan ujian lewat browser, dan Lembaga tidak perlu memasang atau mengelola server sendiri.</p>
+                </details>
+                            <details>
+                    <summary>
+                        Apakah Peserta perlu memasang aplikasi?
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    </summary>
+                    <p class="pub-faq-body">Tidak. Peserta cukup membuka browser di HP, tablet, atau laptop. Untuk ujian dengan pengamanan ketat, Lembaga bisa mewajibkan Safe Exam Browser di komputer atau aplikasi E-Ujian Browser di Android.</p>
+                </details>
+                            <details>
+                    <summary>
+                        Bagaimana kalau internet Peserta putus di tengah ujian?
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    </summary>
+                    <p class="pub-faq-body">Jawaban yang sudah terkirim tetap aman tersimpan. Lembaga bisa mengaktifkan opsi menghentikan timer saat Peserta offline, sehingga waktunya tidak terbuang dan pengerjaan berlanjut begitu tersambung kembali.</p>
+                </details>
+                            <details>
+                    <summary>
+                        Berapa banyak Peserta yang bisa ujian bersamaan?
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    </summary>
+                    <p class="pub-faq-body">Setelah pembelian poin pertama, tidak ada batas jumlah Peserta. Kapasitas server menyesuaikan otomatis saat banyak ujian berjalan bersamaan. Sebelum pembelian pertama, satu Lembaga bisa mencoba dengan maksimal 25 Peserta.</p>
+                </details>
+                            <details>
+                    <summary>
+                        Soal lama kami ada di Word dan Excel. Harus diketik ulang?
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    </summary>
+                    <p class="pub-faq-body">Tidak. Soal bisa di-import dari template Word atau Excel, bahkan dari PDF bebas yang strukturnya dirapikan AI. Kunci jawaban dan pembahasan juga bisa di-import.</p>
+                </details>
+                            <details>
+                    <summary>
+                        Apakah bisa terhubung dengan sistem akademik atau LMS kami?
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    </summary>
+                    <p class="pub-faq-body">Bisa. Tersedia API untuk menambah Peserta, membuat sesi, dan mengambil hasil ujian dari sistem Anda. Dokumentasinya ada di menu Dokumentasi API pada akun admin Lembaga.</p>
+                </details>
+                            <details>
+                    <summary>
+                        Bagaimana cara menghitung poin yang dibutuhkan?
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    </summary>
+                    <p class="pub-faq-body">Jumlah Peserta dikali jumlah hari ujian. Satu Peserta yang mengerjakan beberapa mata pelajaran di hari yang sama tetap dihitung 1 poin.</p>
+                </details>
+                            <details>
+                    <summary>
+                        Apakah poin bisa hangus?
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    </summary>
+                    <p class="pub-faq-body">Tidak. Poin tidak memiliki masa berlaku dan akun tetap aktif meskipun sedang tidak ada ujian.</p>
+                </details>
+                            <details>
+                    <summary>
+                        Apakah sekolah bisa membayar dengan dana BOS?
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    </summary>
+                    <p class="pub-faq-body">Bisa. Sekolah dan yayasan pendidikan dapat membeli poin lewat marketplace SIPLah.</p>
+                </details>
+                            <details>
+                    <summary>
+                        Bisakah kami mencoba dulu sebelum membeli?
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    </summary>
+                    <p class="pub-faq-body">Bisa. Daftarkan Lembaga Anda dan dapatkan bonus 50 poin untuk mencoba ujian sungguhan dengan maksimal 25 Peserta.</p>
+                </details>
+                    </div>
+    </div>
+</section>
+    <section class="pub-section" id="tentang">
+    <div class="pub-container">
+        <div class="pub-cta">
+            <h2>Siap ujian tanpa ribet?</h2>
+            <p>Daftar gratis sekarang dan rasakan kemudahan ujian online. Tanpa biaya bulanan, bayar hanya saat digunakan.</p>
+            <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
+                <a href="https://app.e-ujian.com/register-lembaga" class="ui-btn ui-btn-lg bg-white text-gray-900 hover:bg-gray-100">Daftar lembaga</a>
+                <a href="https://app.e-ujian.com/login" class="ui-btn ui-btn-lg border border-gray-600 text-white hover:bg-gray-800">Masuk</a>
+            </div>
+                    </div>
+    </div>
+</section>
+    <div class="pub-container pb-10 pt-4 sm:pb-14 sm:pt-6" id="afiliator">
+    <div class="pub-affiliate">
+        <p class="text-sm text-gray-600">
+            <span class="font-semibold text-gray-900">Punya jaringan sekolah atau komunitas?</span>
+            Dapatkan komisi hingga <strong class="font-semibold text-gray-900">20%</strong> dari setiap transaksi yang Anda rekomendasikan.
+        </p>
+        <a
+    href="https://app.e-ujian.com/jadi-afiliator"
+    class="ui-btn ui-btn-sm ui-btn-secondary"
+>
+    
+            <span>Jadi afiliator</span>
+    
+    </a>
+    </div>
+</div>
+    </main>
+
+            <footer class="pub-footer">
+    <div class="pub-container">
+        <div class="pub-footer-top">
+            <div class="pub-footer-brand">
+                <span role="img" aria-label="e-ujian.com" style="display:inline-flex;align-items:center;font-size:1.25rem;color:#111827;line-height:1;white-space:nowrap">
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 28 28" fill="currentColor" style="flex:none">
+        <rect x="1" y="1" width="11.5" height="11.5" rx="3.5"/>
+        <rect x="15.5" y="1" width="11.5" height="11.5" rx="3.5"/>
+        <rect x="1" y="15.5" width="11.5" height="11.5" rx="3.5"/>
+        <path d="M17.2 21.4l3.2 3.2 5.5-6.3" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+        <span aria-hidden="true" class="" style="margin-left:.55em;font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-weight:650;letter-spacing:-.03em">e-ujian<span style="font-weight:500;color:#9ca3af;letter-spacing:-.01em">.com</span></span>
+    </span>
+                <p>E-ujian.com adalah produk PT DOOVERA TEKNOLOGI INDONESIA. Kami mulai sejak 2020 dan terus meningkatkan layanan agar membantu lebih banyak lembaga dan perorangan.</p>
+            </div>
+
+            <div class="pub-footer-cols">
+                <div>
+                    <h4>Menu</h4>
+                    <a href="https://app.e-ujian.com#fitur">Fitur</a>
+                    <a href="https://app.e-ujian.com#keamanan">Keamanan</a>
+                    <a href="https://app.e-ujian.com#harga">Harga</a>
+                    <a href="https://app.e-ujian.com#asisten-ai">Asisten AI</a>
+                    <a href="https://app.e-ujian.com#faq">FAQ</a>
+                    <a href="https://app.e-ujian.com/jadi-afiliator">Afiliator</a>
+                    <a href="https://app.e-ujian.com/login">Masuk</a>
+                </div>
+                <div>
+                    <h4>Panduan</h4>
+                    <a href="https://app.e-ujian.com/panduan">Semua panduan</a>
+                    <a href="https://app.e-ujian.com/panduan/melakukan-pendaftaran-lembaga">Pendaftaran lembaga</a>
+                    <a href="https://app.e-ujian.com/panduan/membuat-sesi-ujian">Membuat sesi ujian</a>
+                    <a href="https://app.e-ujian.com/panduan/panduan-peserta-ujian">Panduan peserta</a>
+                    <a href="https://www.youtube.com/playlist?list=PLf-FzpqZS9Bo" target="_blank" rel="noopener noreferrer">Tutorial video</a>
+                </div>
+                <div>
+                    <h4>Legal</h4>
+                    <a href="https://app.e-ujian.com/privacy-policy">Kebijakan privasi</a>
+                    <a href="https://app.e-ujian.com/tos">Syarat layanan</a>
+                    <a href="https://app.e-ujian.com/ketentuan">Ketentuan penggunaan</a>
+                </div>
+            </div>
+        </div>
+
+        <p class="pub-footer-copy">&copy; 2026 E-Ujian. Hak cipta dilindungi.</p>
+    </div>
+</footer>
+    
+    <link rel="stylesheet" href="https://d2dro6vj45qr65.cloudfront.net/assets/js/vendor/sweetalert2@11.26.25/sweetalert2.min.css?v=03cdc65908">
+    <script src="https://d2dro6vj45qr65.cloudfront.net/assets/js/vendor/sweetalert2@11.26.25/sweetalert2.all.min.js?v=df4ddb0df3"></script>
+    <script>
+    /*
+     * Tema SweetAlert2 mengikuti bahasa desain (DESIGN.md).
+     * window.Swal diganti mixin bertema, jadi seluruh Swal.fire() / Swal.mixin()
+     * di halaman ikut tanpa diubah satu per satu. Tombol memakai class .ui-btn
+     * (resources/css/ui.css); gaya popup ada di bagian "Dialog" file yang sama.
+     *
+     * confirmButtonColor lama tidak lagi dipakai sebagai warna, tapi dibaca
+     * untuk menentukan tone tombol: merah -> danger, amber/oranye -> warning,
+     * hijau -> success, abu -> secondary, selainnya -> primary.
+     *
+     * Hanya aktif di layout ber-<html data-bg> (admin v4 dan UI peserta);
+     * tema legacy tetap bawaan.
+     */
+    (function () {
+        if (!window.Swal || !document.documentElement.hasAttribute('data-bg')) return;
+
+        const Base = window.Swal;
+        const btn = (tone) => 'ui-btn ui-btn-md ui-btn-' + tone;
+        const baseClasses = {
+            popup: 'ui-swal',
+            confirmButton: btn('primary'),
+            denyButton: btn('secondary'),
+            cancelButton: btn('secondary'),
+        };
+
+        function toneOf(color) {
+            const m = /^#?([0-9a-f]{3}|[0-9a-f]{6})$/i.exec(String(color || '').trim());
+            if (!m) return 'primary';
+            let hex = m[1];
+            if (hex.length === 3) hex = hex.replace(/./g, '$&$&');
+            const [r, g, b] = [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255);
+            const max = Math.max(r, g, b), min = Math.min(r, g, b), d = max - min;
+            if (d < 0.12) return 'secondary';
+            let h = max === r ? ((g - b) / d) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
+            h = (h * 60 + 360) % 360;
+            if (h < 15 || h >= 335) return 'danger';
+            if (h < 50) return 'warning';
+            if (h >= 80 && h < 170) return 'success';
+            return 'primary';
+        }
+
+        const Themed = Base.mixin({ buttonsStyling: false, customClass: baseClasses });
+
+        Themed.fire = function (...args) {
+            const opts = args.length === 1 && args[0] && typeof args[0] === 'object' ? args[0] : null;
+            if (opts) {
+                args[0] = Object.assign({}, opts, {
+                    customClass: Object.assign({}, baseClasses, {
+                        confirmButton: btn(opts.confirmButtonColor ? toneOf(opts.confirmButtonColor) : 'primary'),
+                    }, opts.customClass || {}),
+                });
+            }
+            return Base.fire.apply(this, args);
+        };
+
+        window.Swal = Themed;
+    })();
+</script>
+
+    </body>
+</html>

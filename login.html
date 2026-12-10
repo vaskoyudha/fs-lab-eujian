@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" data-bg="polos">
+<head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="csrf-token" content="A3siMvt8NdMSMysmu5y8T5Sy7FbC89ViFUfdm7Ak">
+<title>Masuk | E-Ujian V4</title>
+
+<link rel="icon" type="image/png" sizes="32x32" href="https://d2dro6vj45qr65.cloudfront.net/assets/images/favicon-32x32.png?v=fc16e343a5">
+
+<link rel="preload" as="style" href="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/app-B9ZeyiV_.css" /><link rel="preload" as="style" href="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/public-CGlE-ILA.css" /><link rel="modulepreload" as="script" href="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/app-B-XTIjy4.js" /><link rel="modulepreload" as="script" href="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/module.esm-UQ3Gm4yA.js" /><link rel="modulepreload" as="script" href="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/quill--fBJ3p-4.js" /><link rel="modulepreload" as="script" href="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/image-upload-BzIARtT4.js" /><link rel="stylesheet" href="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/app-B9ZeyiV_.css" /><link rel="stylesheet" href="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/public-CGlE-ILA.css" /><script type="module" src="https://d2dro6vj45qr65.cloudfront.net/assets/build/assets/app-B-XTIjy4.js"></script></head>
+<body class="bg-white font-sans antialiased text-gray-900">
+        <div class="pub-split ">
+        <section class="pub-split-main">
+            <header class="pub-split-header">
+                <a href="https://app.e-ujian.com" aria-label="e-ujian">
+                    <span role="img" aria-label="e-ujian.com" style="display:inline-flex;align-items:center;font-size:1.5rem;color:#111827;line-height:1;white-space:nowrap">
+    <svg aria-hidden="true" width="26" height="26" viewBox="0 0 28 28" fill="currentColor" style="flex:none">
+        <rect x="1" y="1" width="11.5" height="11.5" rx="3.5"/>
+        <rect x="15.5" y="1" width="11.5" height="11.5" rx="3.5"/>
+        <rect x="1" y="15.5" width="11.5" height="11.5" rx="3.5"/>
+        <path d="M17.2 21.4l3.2 3.2 5.5-6.3" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+        <span aria-hidden="true" class="" style="margin-left:.55em;font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-weight:650;letter-spacing:-.03em">e-ujian<span style="font-weight:500;color:#9ca3af;letter-spacing:-.01em">.com</span></span>
+    </span>
+                </a>
+                <a href="https://app.e-ujian.com" class="pub-auth-link text-sm">Beranda</a>
+            </header>
+
+            <div class="pub-split-form">
+                <div class="mb-8">
+                                            <h1 class="pub-split-title">Masuk ke akun Anda</h1>
+                        <p class="pub-split-sub">Kelola ujian online lembaga Anda dengan lebih mudah</p>
+                                    </div>
+
+                <form method="POST" action="https://app.e-ujian.com/login" class="space-y-4">
+        <input type="hidden" name="_token" value="A3siMvt8NdMSMysmu5y8T5Sy7FbC89ViFUfdm7Ak" autocomplete="off">
+        <div >
+            <label for="email" class="ui-label mb-1.5">
+            Email        </label>
+        <input type="text" id="email" class="ui-control" name="email" required="required" autofocus="autofocus" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="nama@email.com">
+    </div>
+
+        <div >
+            <label for="password" class="ui-label mb-1.5">
+            Password        </label>
+        <div class="pub-auth-pw" x-data="{ show: false }">
+                <input type="password" id="password" class="ui-control" :type="show ? 'text' : 'password'" name="password" required="required" autocomplete="current-password" placeholder="Masukkan password">
+                <button type="button" class="pub-auth-pw-toggle" @click="show = !show"
+                        :aria-label="show ? 'Sembunyikan password' : 'Tampilkan password'" :aria-pressed="show.toString()">
+                    <svg x-show="!show" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                        <circle cx="12" cy="12" r="3"/>
+                    </svg>
+                    <svg x-show="show" x-cloak width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17.94 17.94A10.07 10.07 0 0112 20c-7 0-11-8-11-8a18.45 18.45 0 015.06-5.94M9.9 4.24A9.12 9.12 0 0112 4c7 0 11 8 11 8a18.5 18.5 0 01-2.16 3.19m-6.72-1.07a3 3 0 11-4.24-4.24"/>
+                        <line x1="1" y1="1" x2="23" y2="23"/>
+                    </svg>
+                </button>
+            </div>
+    </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2">
+            <label class="ui-check">
+    <input type="checkbox" class="ui-checkbox" id="remember_me" name="remember">
+            <span>
+            Ingat saya
+                    </span>
+    </label>
+
+                            <a class="pub-auth-link text-sm" href="https://app.e-ujian.com/forgot-password">Lupa password?</a>
+                    </div>
+
+        <button
+    type="submit"
+    class="ui-btn ui-btn-lg ui-btn-primary w-full"
+>
+    
+            Masuk
+    
+    </button>
+    </form>
+
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            
+            
+            // Handle force logout from URL parameter first (priority)
+            const urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.get('reason') === 'force_logout') {
+                Swal.fire({
+                    icon: 'warning',
+                    title: 'Dikeluarkan dari Sesi',
+                    text: 'Anda telah dikeluarkan dari sesi ujian oleh pengawas.',
+                });
+                // Clean URL
+                window.history.replaceState({}, document.title, window.location.pathname);
+            }
+                    });
+    </script>
+
+                                    <p class="mt-8 text-center text-sm text-gray-600">
+                        Belum punya akun?
+                        <a href="https://app.e-ujian.com/register-lembaga" class="pub-auth-link">Daftar lembaga</a>
+                    </p>
+                            </div>
+        </section>
+
+                        <aside class="pub-split-aside" x-data="splitTyper(JSON.parse('[{\u0022lead\u0022:\u0022Buat soal, jadwalkan sesi, dan\u0022,\u0022mark\u0022:\u0022lihat hasil ujian secara otomatis.\u0022,\u0022text\u0022:\u0022Peserta mengerjakan dari HP atau laptop, proktor memantau langsung, dan koreksi serta analisis nilai selesai tanpa kerja manual.\u0022},{\u0022lead\u0022:\u0022Peserta mengerjakan ujian dari\u0022,\u0022mark\u0022:\u0022HP atau laptop, di mana saja.\u0022,\u0022text\u0022:\u0022Navigasi nomor soal dan penanda ragu-ragu membantu peserta menjawab dengan tenang.\u0022},{\u0022lead\u0022:\u0022Proktor memantau\u0022,\u0022mark\u0022:\u0022peserta secara langsung.\u0022,\u0022text\u0022:\u0022Lihat siapa yang sedang mengerjakan, tambah waktu, atau jeda ujian dari satu layar pemantauan.\u0022},{\u0022lead\u0022:\u0022Soal dari Word atau Excel\u0022,\u0022mark\u0022:\u0022diimpor dalam hitungan menit.\u0022,\u0022text\u0022:\u0022Atau buat soal baru dengan bantuan AI, lalu susun jadi paket yang siap dijadwalkan.\u0022}]'))">
+            <p class="pub-split-aside-top">Platform ujian online untuk sekolah, kampus, dan lembaga pelatihan.</p>
+            <div>
+                <h2 class="pub-split-aside-title">
+                    <span class="sr-only" x-text="current.lead + ' ' + current.mark">Buat soal, jadwalkan sesi, dan lihat hasil ujian secara otomatis.</span>
+                    <span aria-hidden="true">
+                        <span x-text="lead">Buat soal, jadwalkan sesi, dan</span>
+                        <span class="pub-split-mark" x-show="mark" x-text="mark">lihat hasil ujian secara otomatis.</span><span class="pub-split-caret" x-show="typing" x-cloak></span>
+                    </span>
+                </h2>
+                <p class="pub-split-aside-text" :class="{ 'opacity-0': !showText }" x-text="current.text">Peserta mengerjakan dari HP atau laptop, proktor memantau langsung, dan koreksi serta analisis nilai selesai tanpa kerja manual.</p>
+
+                <div class="pub-ljk" x-data="ljkDemo(30, [4, 11, 19, 25])" aria-hidden="true">
+                    <div class="pub-ljk-head">
+                        <span>Nomor soal</span>
+                        <span><span x-text="done"></span>/30 terjawab</span>
+                    </div>
+                    <div class="pub-ljk-grid">
+                        <template x-for="i in total" :key="i">
+                            <span class="pub-ljk-cell"
+                                  :class="{ 'is-done': i <= p, 'is-now': i === p + 1, 'is-ragu': i <= p && ragu.includes(i) }"
+                                  x-text="i"></span>
+                        </template>
+                    </div>
+                    <p class="pub-ljk-legend"><span class="pub-ljk-key is-done"></span>Terjawab <span class="pub-ljk-key is-ragu"></span>Ragu-ragu <span class="pub-ljk-key"></span>Belum</p>
+                </div>
+            </div>
+            <p class="pub-split-aside-foot">Tanpa biaya bulanan. Bayar saat ada ujian.</p>
+        </aside>
+            </div>
+
+    <script>
+        // Papan nomor soal: terisi satu per satu, lalu mengulang. Statis bila prefers-reduced-motion.
+        document.addEventListener('alpine:init', () => {
+            Alpine.data('ljkDemo', (total, ragu) => ({
+                total, ragu, p: 18,
+                get done() { return this.p; },
+                async init() {
+                    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+                    this.p = 0;
+                    while (true) {
+                        while (this.p < this.total) { this.p++; await new Promise(r => setTimeout(r, 420)); }
+                        await new Promise(r => setTimeout(r, 2500));
+                        this.p = 0;
+                        await new Promise(r => setTimeout(r, 600));
+                    }
+                },
+            }));
+        });
+
+        // Mengetik bergantian antar pesan; tanpa animasi bila prefers-reduced-motion.
+        document.addEventListener('alpine:init', () => {
+            Alpine.data('splitTyper', (messages) => ({
+                messages, i: 0, n: 0, typing: false, showText: true,
+                get current() { return this.messages[this.i]; },
+                get lead() { return this.current.lead.slice(0, this.n); },
+                get mark() { return this.n > this.current.lead.length + 1 ? this.current.mark.slice(0, this.n - this.current.lead.length - 1) : ''; },
+                get total() { return this.current.lead.length + 1 + this.current.mark.length; },
+                wait(ms) { return new Promise(r => setTimeout(r, ms)); },
+                async init() {
+                    this.n = this.total;
+                    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || this.messages.length < 2) return;
+                    await this.wait(3500);
+                    while (true) {
+                        this.typing = true;
+                        while (this.n > 0) { this.n = Math.max(0, this.n - 2); await this.wait(18); }
+                        this.showText = false;
+                        await this.wait(200);
+                        this.i = (this.i + 1) % this.messages.length;
+                        this.showText = true;
+                        while (this.n < this.total) { this.n++; await this.wait(38); }
+                        this.typing = false;
+                        await this.wait(3500);
+                    }
+                },
+            }));
+        });
+    </script>
+
+    <link rel="stylesheet" href="https://d2dro6vj45qr65.cloudfront.net/assets/js/vendor/sweetalert2@11.26.25/sweetalert2.min.css?v=03cdc65908">
+<script src="https://d2dro6vj45qr65.cloudfront.net/assets/js/vendor/sweetalert2@11.26.25/sweetalert2.all.min.js?v=df4ddb0df3"></script>
+<script>
+    /*
+     * Tema SweetAlert2 mengikuti bahasa desain (DESIGN.md).
+     * window.Swal diganti mixin bertema, jadi seluruh Swal.fire() / Swal.mixin()
+     * di halaman ikut tanpa diubah satu per satu. Tombol memakai class .ui-btn
+     * (resources/css/ui.css); gaya popup ada di bagian "Dialog" file yang sama.
+     *
+     * confirmButtonColor lama tidak lagi dipakai sebagai warna, tapi dibaca
+     * untuk menentukan tone tombol: merah -> danger, amber/oranye -> warning,
+     * hijau -> success, abu -> secondary, selainnya -> primary.
+     *
+     * Hanya aktif di layout ber-<html data-bg> (admin v4 dan UI peserta);
+     * tema legacy tetap bawaan.
+     */
+    (function () {
+        if (!window.Swal || !document.documentElement.hasAttribute('data-bg')) return;
+
+        const Base = window.Swal;
+        const btn = (tone) => 'ui-btn ui-btn-md ui-btn-' + tone;
+        const baseClasses = {
+            popup: 'ui-swal',
+            confirmButton: btn('primary'),
+            denyButton: btn('secondary'),
+            cancelButton: btn('secondary'),
+        };
+
+        function toneOf(color) {
+            const m = /^#?([0-9a-f]{3}|[0-9a-f]{6})$/i.exec(String(color || '').trim());
+            if (!m) return 'primary';
+            let hex = m[1];
+            if (hex.length === 3) hex = hex.replace(/./g, '$&$&');
+            const [r, g, b] = [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255);
+            const max = Math.max(r, g, b), min = Math.min(r, g, b), d = max - min;
+            if (d < 0.12) return 'secondary';
+            let h = max === r ? ((g - b) / d) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
+            h = (h * 60 + 360) % 360;
+            if (h < 15 || h >= 335) return 'danger';
+            if (h < 50) return 'warning';
+            if (h >= 80 && h < 170) return 'success';
+            return 'primary';
+        }
+
+        const Themed = Base.mixin({ buttonsStyling: false, customClass: baseClasses });
+
+        Themed.fire = function (...args) {
+            const opts = args.length === 1 && args[0] && typeof args[0] === 'object' ? args[0] : null;
+            if (opts) {
+                args[0] = Object.assign({}, opts, {
+                    customClass: Object.assign({}, baseClasses, {
+                        confirmButton: btn(opts.confirmButtonColor ? toneOf(opts.confirmButtonColor) : 'primary'),
+                    }, opts.customClass || {}),
+                });
+            }
+            return Base.fire.apply(this, args);
+        };
+
+        window.Swal = Themed;
+    })();
+</script>
+</body>
+</html>

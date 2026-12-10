@@ -1,0 +1,110 @@
+{
+  "_image-upload-BzIARtT4.js": {
+    "file": "assets/image-upload-BzIARtT4.js",
+    "name": "image-upload"
+  },
+  "_module.esm-UQ3Gm4yA.js": {
+    "file": "assets/module.esm-UQ3Gm4yA.js",
+    "name": "module.esm"
+  },
+  "_quill--fBJ3p-4.js": {
+    "file": "assets/quill--fBJ3p-4.js",
+    "name": "quill"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-B9ZeyiV_.css",
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "name": "app",
+    "names": [
+      "app.css"
+    ]
+  },
+  "resources/css/arabic-print.css": {
+    "file": "assets/arabic-print-DHEOYe3z.css",
+    "src": "resources/css/arabic-print.css",
+    "isEntry": true,
+    "name": "arabic-print",
+    "names": [
+      "arabic-print.css"
+    ]
+  },
+  "resources/css/portal.css": {
+    "file": "assets/portal-CFLcpj5G.css",
+    "src": "resources/css/portal.css",
+    "isEntry": true,
+    "name": "portal",
+    "names": [
+      "portal.css"
+    ]
+  },
+  "resources/css/public/public.css": {
+    "file": "assets/public-CGlE-ILA.css",
+    "src": "resources/css/public/public.css",
+    "isEntry": true,
+    "name": "public",
+    "names": [
+      "public.css"
+    ]
+  },
+  "resources/fonts/amiri/amiri-arabic-400-normal.woff2": {
+    "file": "assets/amiri-arabic-400-normal-CT-oGClK.woff2",
+    "src": "resources/fonts/amiri/amiri-arabic-400-normal.woff2"
+  },
+  "resources/fonts/amiri/amiri-arabic-700-normal.woff2": {
+    "file": "assets/amiri-arabic-700-normal-3pcsEkwp.woff2",
+    "src": "resources/fonts/amiri/amiri-arabic-700-normal.woff2"
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-B-XTIjy4.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "imports": [
+      "_module.esm-UQ3Gm4yA.js",
+      "_quill--fBJ3p-4.js",
+      "_image-upload-BzIARtT4.js"
+    ]
+  },
+  "resources/js/berita-editor.js": {
+    "file": "assets/berita-editor-2uccCN1b.js",
+    "name": "berita-editor",
+    "src": "resources/js/berita-editor.js",
+    "isEntry": true,
+    "imports": [
+      "_quill--fBJ3p-4.js",
+      "_image-upload-BzIARtT4.js"
+    ],
+    "css": [
+      "assets/berita-editor-B2UFwhp3.css"
+    ]
+  },
+  "resources/js/exam-session.js": {
+    "file": "assets/exam-session-DofRdhZS.js",
+    "name": "exam-session",
+    "src": "resources/js/exam-session.js",
+    "isEntry": true
+  },
+  "resources/js/exam.js": {
+    "file": "assets/exam-1zJU3n5I.js",
+    "name": "exam",
+    "src": "resources/js/exam.js",
+    "isEntry": true,
+    "imports": [
+      "_module.esm-UQ3Gm4yA.js",
+      "_quill--fBJ3p-4.js"
+    ]
+  },
+  "resources/js/landing-tenant-showcase.js": {
+    "file": "assets/landing-tenant-showcase-m1s1lCce.js",
+    "name": "landing-tenant-showcase",
+    "src": "resources/js/landing-tenant-showcase.js",
+    "isEntry": true
+  },
+  "resources/js/landing.js": {
+    "file": "assets/landing-D3fOwjp-.js",
+    "name": "landing",
+    "src": "resources/js/landing.js",
+    "isEntry": true
+  }
+}

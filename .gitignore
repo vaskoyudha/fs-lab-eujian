@@ -1,0 +1,12 @@
+# Disposable test artifacts — never commit these
+**/*-profile/
+poc/poc/
+poc/*.err
+*.zip
+
+# Upstream reference clone (has its own .git)
+upstream/
+
+# Local caches / OS noise
+.DS_Store
+Thumbs.db

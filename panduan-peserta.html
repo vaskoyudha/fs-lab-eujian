@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="6gRTHBqNVeTvw2ujDvjaIV7HnqPbvgfCIBRETBzy">
+
+    <title>Panduan Peserta Ujian | E-Ujian V4</title>
+            <meta name="description" content="Dari menerima akun, masuk sesi, mengerjakan soal, hingga melihat nilai.">
+        <link rel="canonical" href="https://app.e-ujian.com/panduan/panduan-peserta-ujian">
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://app.e-ujian.com/panduan/panduan-peserta-ujian">
+    <meta property="og:title" content="Panduan Peserta Ujian - Panduan E-Ujian">
+            <meta property="og:description" content="Dari menerima akun, masuk sesi, mengerjakan soal, hingga melihat nilai.">
+        <meta property="og:site_name" content="E-Ujian">
+    <meta property="og:locale" content="id_ID">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="https://d2dro6vj45qr65.cloudfront.net/assets/images/favicon-32x32.png?v=fc16e343a5">
+
+    <link rel="preconnect" href="https://fonts.bunny.net">
+    <link href="https://fonts.bunny.net/css?family=ibm-plex-mono:400,500,600&family=ibm-plex-sans:400,450,500,600,700&display=swap" rel="stylesheet" />
+
+    <style>
+        /*
+        | Panduan E-Ujian — bahasa visual "lembar ujian".
+        | Penomoran, penanda isian, dan penanda ragu diambil dari artefak
+        | yang sudah dikenal pengguna: LJK dan panel navigasi soal.
+        */
+        :root {
+            --paper:      #ECEFF4;
+            --paper-deep: #E1E7F0;
+            --sheet:      #FFFFFF;
+
+            --graphite:   #1E232B;
+            --graphite-2: #4B5563;
+            --graphite-3: #7C8797;
+
+            --rule:       #CBD5E3;
+            --rule-soft:  #E5EAF2;
+
+            --ink:        #1558B0;
+            --ink-bright: #1F8CEB;
+            --ink-wash:   #E7EFFA;
+
+            --ragu:       #B67208;
+            --ragu-wash:  #FDF4E3;
+
+            --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+            --sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+        }
+
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: var(--sans);
+            font-size: 16px;
+            color: var(--graphite-2);
+            background: var(--paper);
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 { font-weight: 600; color: var(--graphite); letter-spacing: -0.015em; }
+
+        a { color: var(--ink); }
+
+        :focus-visible {
+            outline: 2px solid var(--ink-bright);
+            outline-offset: 2px;
+            border-radius: 2px;
+        }
+
+        /* Penanda nomor — kotak isian pada lembar jawab. */
+        .pd-mark {
+            flex: none;
+            display: grid;
+            place-items: center;
+            font-family: var(--mono);
+            font-size: 0.75rem;
+            font-weight: 500;
+            font-variant-numeric: tabular-nums;
+            color: var(--ink);
+            background: var(--sheet);
+            border: 1px solid var(--rule);
+            border-radius: 3px;
+            width: 2rem;
+            height: 2rem;
+            transition: background-color .16s ease, color .16s ease, border-color .16s ease;
+        }
+        .pd-mark.is-filled {
+            color: var(--sheet);
+            background: var(--ink);
+            border-color: var(--ink);
+        }
+
+        /* Label mono kecil, dipakai untuk eyebrow, bagian, dan meta. */
+        .pd-tag {
+            font-family: var(--mono);
+            font-size: 0.6875rem;
+            font-weight: 500;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--graphite-3);
+        }
+
+        /* ---------- Header ---------- */
+        .pd-header { background: var(--sheet); border-bottom: 1px solid var(--rule); }
+        .pd-header-inner {
+            max-width: 1080px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+            height: 3.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+        .pd-brand { display: flex; align-items: center; gap: 0.875rem; text-decoration: none; min-width: 0; }
+        .pd-brand img { height: 26px; width: auto; }
+        .pd-brand span {
+            font-family: var(--mono);
+            font-size: 0.6875rem;
+            font-weight: 500;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--graphite-3);
+            padding-left: 0.875rem;
+            border-left: 1px solid var(--rule);
+        }
+        .pd-home {
+            font-family: var(--mono);
+            font-size: 0.6875rem;
+            font-weight: 500;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--graphite-3);
+            text-decoration: none;
+            white-space: nowrap;
+            transition: color .16s ease;
+        }
+        .pd-home:hover { color: var(--ink); }
+
+        /* ---------- Shell ---------- */
+        .pd-shell { flex: 1 0 auto; width: 100%; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+        .pd-shell.is-narrow { max-width: 868px; }
+        .pd-shell.is-wide { max-width: 1080px; }
+
+        /* ---------- Footer ---------- */
+        .pd-footer { flex: none; background: var(--sheet); border-top: 1px solid var(--rule); }
+        .pd-footer-inner {
+            max-width: 1080px;
+            margin: 0 auto;
+            padding: 1.375rem 1.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.625rem 1.5rem;
+            align-items: center;
+            justify-content: space-between;
+            font-family: var(--mono);
+            font-size: 0.6875rem;
+            letter-spacing: 0.06em;
+            color: var(--graphite-3);
+        }
+        .pd-footer-inner a { color: var(--graphite-3); text-decoration: none; }
+        .pd-footer-inner a:hover { color: var(--ink); }
+        .pd-footer-links { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+
+        @media (max-width: 640px) {
+            .pd-brand span { display: none; }
+            .pd-shell { padding: 2rem 1.125rem 3.5rem; }
+            .pd-header-inner, .pd-footer-inner { padding-left: 1.125rem; padding-right: 1.125rem; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+        }
+    </style>
+
+    <style>
+            .pd-columns { display: grid; grid-template-columns: 232px minmax(0, 1fr); gap: 3rem; align-items: start; }
+
+            /* ---------- Sidebar: daftar panduan ---------- */
+            .pd-side { position: sticky; top: 2rem; max-height: calc(100vh - 4rem); overflow-y: auto; padding-right: 0.5rem; }
+            .pd-side-head { padding-bottom: 0.75rem; border-bottom: 1px solid var(--rule); margin-bottom: 1.25rem; }
+            .pd-side-group + .pd-side-group { margin-top: 1.5rem; }
+            .pd-side-group-label { display: block; margin-bottom: 0.5rem; }
+            .pd-side-group-label .pd-tag { display: block; }
+            .pd-side-group-label .pd-tag + .pd-tag { color: var(--graphite); font-weight: 600; margin-top: 0.125rem; }
+            .pd-side-link {
+                display: flex;
+                align-items: center;
+                gap: 0.625rem;
+                padding: 0.375rem 0.5rem;
+                margin-left: -0.5rem;
+                border-radius: 4px;
+                font-size: 0.8125rem;
+                line-height: 1.4;
+                color: var(--graphite-2);
+                text-decoration: none;
+                transition: background-color .16s ease, color .16s ease;
+            }
+            .pd-side-link .pd-mark { width: 1.5rem; height: 1.5rem; font-size: 0.625rem; border-radius: 2px; }
+            .pd-side-link:hover { background: var(--paper-deep); color: var(--graphite); }
+            .pd-side-link.is-active { background: var(--ink-wash); color: var(--graphite); font-weight: 600; }
+
+            /* ---------- Artikel ---------- */
+            .pd-article {
+                background: var(--sheet);
+                border: 1px solid var(--rule);
+                border-radius: 6px;
+                padding: 2.75rem 3rem;
+            }
+            .pd-article-head { padding-bottom: 1.75rem; border-bottom: 1px solid var(--rule); margin-bottom: 2rem; }
+            .pd-article-meta { display: flex; align-items: center; gap: 0.625rem; margin-bottom: 1.125rem; }
+            .pd-article-meta .pd-rule { flex: 1; height: 1px; background: var(--rule-soft); }
+            .pd-article-title { display: flex; align-items: flex-start; gap: 1rem; }
+            .pd-article-title .pd-mark { width: 2.5rem; height: 2.5rem; font-size: 0.875rem; margin-top: 0.15rem; }
+            .pd-article-head h1 {
+                font-size: clamp(1.5rem, 3.5vw, 2rem);
+                font-weight: 600;
+                line-height: 1.2;
+                letter-spacing: -0.025em;
+            }
+            .pd-article-head p { font-size: 0.9375rem; line-height: 1.6; color: var(--graphite-3); margin-top: 0.5rem; }
+
+            /* ---------- Isi ---------- */
+            .pd-prose { counter-reset: gbr; font-size: 1rem; line-height: 1.72; color: var(--graphite-2); }
+            .pd-prose > * + * { margin-top: 1.1rem; }
+            .pd-prose h2 {
+                font-size: 1.1875rem;
+                font-weight: 600;
+                color: var(--graphite);
+                margin-top: 2.75rem;
+                padding-top: 1.25rem;
+                border-top: 1px solid var(--rule-soft);
+            }
+            .pd-prose h2:first-child { margin-top: 0; padding-top: 0; border-top: none; }
+            .pd-prose h3 { font-size: 0.9375rem; font-weight: 600; color: var(--graphite); margin-top: 2rem; }
+            .pd-prose strong { font-weight: 600; color: var(--graphite); }
+            .pd-prose em { font-style: italic; }
+            .pd-prose a { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; word-break: break-word; }
+            .pd-prose a:hover { color: var(--ink-bright); }
+
+            .pd-prose ul, .pd-prose ol { padding-left: 1.25rem; }
+            .pd-prose ul { list-style: square; }
+            .pd-prose ol { list-style: decimal; }
+            .pd-prose li { margin-top: 0.4rem; padding-left: 0.25rem; }
+            .pd-prose li::marker { color: var(--ink); font-family: var(--mono); font-size: 0.875em; }
+            .pd-prose ul ul, .pd-prose ol ol, .pd-prose ul ol, .pd-prose ol ul { margin-top: 0.4rem; }
+
+            /* Daftar isian — disusun seperti keterangan kolom pada formulir. */
+            .pd-prose dl { border-top: 1px solid var(--rule-soft); }
+            .pd-prose dt {
+                font-family: var(--mono);
+                font-size: 0.75rem;
+                font-weight: 600;
+                letter-spacing: 0.06em;
+                text-transform: uppercase;
+                color: var(--graphite);
+                padding-top: 0.9rem;
+            }
+            .pd-prose dt em { font-style: normal; text-transform: none; letter-spacing: 0; color: var(--graphite-3); font-weight: 400; }
+            .pd-prose dd { margin: 0.35rem 0 0.9rem; padding-bottom: 0.15rem; border-bottom: 1px solid var(--rule-soft); font-size: 0.9375rem; }
+            .pd-prose dd > * + * { margin-top: 0.6rem; }
+
+            /* Gambar — diberi nomor otomatis seperti lampiran manual. */
+            .pd-figure { counter-increment: gbr; margin: 1.75rem 0; }
+            .pd-figure img {
+                display: block;
+                width: 100%;
+                height: auto;
+                border: 1px solid var(--rule);
+                border-radius: 4px;
+                background: var(--paper);
+            }
+            .pd-figure.is-narrow img { max-width: 400px; }
+            .pd-figure figcaption {
+                font-family: var(--mono);
+                font-size: 0.6875rem;
+                letter-spacing: 0.04em;
+                color: var(--graphite-3);
+                margin-top: 0.625rem;
+                padding-left: 0.125rem;
+            }
+            .pd-figure figcaption::before {
+                content: 'Gbr ' counter(gbr, decimal-leading-zero) ' \00a0—\00a0 ';
+                color: var(--ink);
+            }
+
+            /* Catatan — memakai warna penanda "ragu" milik aplikasi untuk peringatan. */
+            .pd-note {
+                border-left: 2px solid var(--ink);
+                background: var(--ink-wash);
+                border-radius: 0 4px 4px 0;
+                padding: 1rem 1.25rem;
+                font-size: 0.9375rem;
+                line-height: 1.65;
+                color: var(--graphite-2);
+            }
+            .pd-note.is-warning { border-left-color: var(--ragu); background: var(--ragu-wash); }
+            .pd-note-title {
+                display: block;
+                font-family: var(--mono);
+                font-size: 0.6875rem;
+                font-weight: 600;
+                letter-spacing: 0.12em;
+                text-transform: uppercase;
+                color: var(--ink);
+                margin-bottom: 0.5rem;
+            }
+            .pd-note.is-warning .pd-note-title { color: var(--ragu); }
+            .pd-note > * + * { margin-top: 0.6rem; }
+            .pd-note ul { padding-left: 1.1rem; list-style: square; }
+            .pd-note li { margin-top: 0.35rem; }
+            .pd-note li::marker { color: var(--ink); }
+            .pd-note.is-warning li::marker { color: var(--ragu); }
+            .pd-note .pd-figure { margin: 1rem 0 0; }
+
+            /* Tabel */
+            .pd-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+            .pd-prose table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; min-width: 420px; }
+            .pd-prose th, .pd-prose td { border-bottom: 1px solid var(--rule-soft); padding: 0.7rem 0.875rem 0.7rem 0; text-align: left; vertical-align: top; }
+            .pd-prose th {
+                font-family: var(--mono);
+                font-size: 0.6875rem;
+                font-weight: 600;
+                letter-spacing: 0.1em;
+                text-transform: uppercase;
+                color: var(--graphite-3);
+                border-bottom-color: var(--rule);
+            }
+
+            /* Jalur menu di dalam aplikasi. */
+            .pd-path {
+                display: inline-block;
+                font-family: var(--mono);
+                font-size: 0.8125rem;
+                color: var(--ink);
+                background: var(--ink-wash);
+                border-radius: 3px;
+                padding: 0.1rem 0.4rem;
+                white-space: nowrap;
+            }
+
+            /* ---------- Sebelumnya / berikutnya ---------- */
+            .pd-jump { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; margin-top: 2rem; background: var(--rule); border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+            .pd-jump-link { display: block; background: var(--sheet); padding: 1.125rem 1.25rem; text-decoration: none; transition: background-color .16s ease; }
+            .pd-jump-link:hover { background: var(--paper-deep); }
+            .pd-jump-link.is-next { text-align: right; }
+            .pd-jump-link .pd-tag { display: block; margin-bottom: 0.35rem; }
+            .pd-jump-judul { display: block; font-size: 0.9375rem; font-weight: 600; color: var(--graphite); line-height: 1.35; }
+            .pd-jump-link:hover .pd-jump-judul { color: var(--ink); }
+            .pd-jump-empty { background: var(--sheet); }
+
+            @media (max-width: 900px) {
+                .pd-columns { grid-template-columns: 1fr; gap: 2.5rem; }
+                .pd-side { position: static; max-height: none; order: 2; padding: 1.5rem 0 0; border-top: 1px solid var(--rule); }
+            }
+
+            @media (max-width: 640px) {
+                .pd-article { padding: 1.75rem 1.25rem; }
+                .pd-article-title .pd-mark { width: 2rem; height: 2rem; font-size: 0.75rem; }
+                .pd-prose { font-size: 0.9688rem; }
+                .pd-prose dd { font-size: 0.9063rem; }
+                .pd-jump { grid-template-columns: 1fr; }
+                .pd-jump-link.is-next { text-align: left; }
+                .pd-jump-empty { display: none; }
+            }
+        </style>
+</head>
+<body>
+    <header class="pd-header">
+        <div class="pd-header-inner">
+            <a href="https://app.e-ujian.com/panduan" class="pd-brand">
+                <span role="img" aria-label="e-ujian.com" style="display:inline-flex;align-items:center;font-size:1.25rem;color:#111827;line-height:1;white-space:nowrap">
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 28 28" fill="currentColor" style="flex:none">
+        <rect x="1" y="1" width="11.5" height="11.5" rx="3.5"/>
+        <rect x="15.5" y="1" width="11.5" height="11.5" rx="3.5"/>
+        <rect x="1" y="15.5" width="11.5" height="11.5" rx="3.5"/>
+        <path d="M17.2 21.4l3.2 3.2 5.5-6.3" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+        <span aria-hidden="true" class="" style="margin-left:.55em;font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-weight:650;letter-spacing:-.03em">e-ujian<span style="font-weight:500;color:#9ca3af;letter-spacing:-.01em">.com</span></span>
+    </span>
+                <span>Panduan</span>
+            </a>
+            <a href="/" class="pd-home">&larr; Beranda</a>
+        </div>
+    </header>
+
+    <main class="pd-shell is-wide">
+        <div class="pd-columns">
+        <aside class="pd-side">
+            <div class="pd-side-head">
+                <span class="pd-tag">Daftar Panduan</span>
+            </div>
+
+                            <div class="pd-side-group">
+                    <span class="pd-side-group-label">
+                        <span class="pd-tag">Bagian 01</span>
+                        <span class="pd-tag">Persiapan Lembaga</span>
+                    </span>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/melakukan-pendaftaran-lembaga"
+                            class="pd-side-link "
+                                                    >
+                            <span class="pd-mark ">01</span>
+                            <span>Melakukan Pendaftaran Lembaga</span>
+                        </a>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/login-aplikasi"
+                            class="pd-side-link "
+                                                    >
+                            <span class="pd-mark ">02</span>
+                            <span>Login Aplikasi</span>
+                        </a>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/membeli-poin"
+                            class="pd-side-link "
+                                                    >
+                            <span class="pd-mark ">03</span>
+                            <span>Membeli Poin</span>
+                        </a>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/kustomisasi-aplikasi"
+                            class="pd-side-link "
+                                                    >
+                            <span class="pd-mark ">04</span>
+                            <span>Kustomisasi Aplikasi</span>
+                        </a>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/menambah-data-operator"
+                            class="pd-side-link "
+                                                    >
+                            <span class="pd-mark ">05</span>
+                            <span>Menambahkan Data Operator</span>
+                        </a>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/menambahkan-data-peserta"
+                            class="pd-side-link "
+                                                    >
+                            <span class="pd-mark ">06</span>
+                            <span>Menambahkan Data Peserta</span>
+                        </a>
+                                    </div>
+                            <div class="pd-side-group">
+                    <span class="pd-side-group-label">
+                        <span class="pd-tag">Bagian 02</span>
+                        <span class="pd-tag">Bank Soal</span>
+                    </span>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/membuat-paket-soal"
+                            class="pd-side-link "
+                                                    >
+                            <span class="pd-mark ">07</span>
+                            <span>Membuat Paket Soal</span>
+                        </a>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/menambahkan-materi"
+                            class="pd-side-link "
+                                                    >
+                            <span class="pd-mark ">08</span>
+                            <span>Menambahkan Materi</span>
+                        </a>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/membuat-grup-soal"
+                            class="pd-side-link "
+                                                    >
+                            <span class="pd-mark ">09</span>
+                            <span>Membuat Grup Soal</span>
+                        </a>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/membuat-bacaan-soal"
+                            class="pd-side-link "
+                                                    >
+                            <span class="pd-mark ">10</span>
+                            <span>Membuat Bacaan Soal</span>
+                        </a>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/menambah-soal-manual"
+                            class="pd-side-link "
+                                                    >
+                            <span class="pd-mark ">11</span>
+                            <span>Menambahkan Soal Secara Manual</span>
+                        </a>
+                                    </div>
+                            <div class="pd-side-group">
+                    <span class="pd-side-group-label">
+                        <span class="pd-tag">Bagian 03</span>
+                        <span class="pd-tag">Import Soal</span>
+                    </span>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/import-soal-excel"
+                            class="pd-side-link "
+                                                    >
+                            <span class="pd-mark ">12</span>
+                            <span>Import Soal dari Ms. Excel</span>
+                        </a>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/import-soal-word"
+                            class="pd-side-link "
+                                                    >
+                            <span class="pd-mark ">13</span>
+                            <span>Import Soal dari File Word</span>
+                        </a>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/import-soal-word-tanpa-zip"
+                            class="pd-side-link "
+                                                    >
+                            <span class="pd-mark ">14</span>
+                            <span>Import Soal dari File Word Tanpa ZIP</span>
+                        </a>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/import-soal-zip"
+                            class="pd-side-link "
+                                                    >
+                            <span class="pd-mark ">15</span>
+                            <span>Import Soal dari File ZIP Gambar</span>
+                        </a>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/import-soal-pdf-ai"
+                            class="pd-side-link "
+                                                    >
+                            <span class="pd-mark ">16</span>
+                            <span>Import Soal dari PDF dengan Bantuan AI</span>
+                        </a>
+                                    </div>
+                            <div class="pd-side-group">
+                    <span class="pd-side-group-label">
+                        <span class="pd-tag">Bagian 04</span>
+                        <span class="pd-tag">Pelaksanaan Ujian</span>
+                    </span>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/membuat-sesi-ujian"
+                            class="pd-side-link "
+                                                    >
+                            <span class="pd-mark ">17</span>
+                            <span>Membuat Sesi Ujian</span>
+                        </a>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/pengawasan-ujian"
+                            class="pd-side-link "
+                                                    >
+                            <span class="pd-mark ">18</span>
+                            <span>Pengawasan Ujian</span>
+                        </a>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/laporan-hasil-ujian"
+                            class="pd-side-link "
+                                                    >
+                            <span class="pd-mark ">19</span>
+                            <span>Melihat Laporan Hasil Ujian</span>
+                        </a>
+                                    </div>
+                            <div class="pd-side-group">
+                    <span class="pd-side-group-label">
+                        <span class="pd-tag">Bagian 05</span>
+                        <span class="pd-tag">Panduan untuk Peserta</span>
+                    </span>
+                                                                    <a
+                            href="https://app.e-ujian.com/panduan/panduan-peserta-ujian"
+                            class="pd-side-link is-active"
+                             aria-current="page"                         >
+                            <span class="pd-mark is-filled">20</span>
+                            <span>Panduan Peserta Ujian</span>
+                        </a>
+                                    </div>
+                    </aside>
+
+        <div>
+            <article class="pd-article">
+                <header class="pd-article-head">
+                    <div class="pd-article-meta">
+                        <a href="https://app.e-ujian.com/panduan" class="pd-tag" style="text-decoration:none">Panduan</a>
+                        <span class="pd-rule"></span>
+                        <span class="pd-tag">Bagian 05 &middot; Panduan untuk Peserta</span>
+                    </div>
+
+                    <div class="pd-article-title">
+                        <span class="pd-mark is-filled">20</span>
+                        <div>
+                            <h1>Panduan Peserta Ujian</h1>
+                            <p>Dari menerima akun, masuk sesi, mengerjakan soal, hingga melihat nilai.</p>
+                        </div>
+                    </div>
+                </header>
+
+                <div class="pd-prose">
+                    <p>
+    Panduan ini ditujukan untuk peserta ujian, mulai dari memperoleh akun, masuk ke sesi, mengerjakan soal,
+    hingga melihat nilai hasil pengerjaan.
+</p>
+
+<h2>Mendapatkan akses peserta</h2>
+
+<ul>
+    <li>Untuk memperoleh akses login, peserta dapat menghubungi pihak terkait di lembaga masing-masing.</li>
+    <li>
+        Peserta akan menerima username, kata sandi, dan tautan melalui email. Tautan tersebut mengarah langsung
+        ke halaman portal lembaga. Cara ini berlaku bagi peserta yang mendaftar melalui registrasi, atau yang
+        usernamenya berupa alamat email.
+    </li>
+</ul>
+
+<figure class="pd-figure ">
+    <img
+        src="https://d2dro6vj45qr65.cloudfront.net/assets/images/panduan/panduan-peserta-ujian/image1.png?v=2be397ed0d"
+        alt="Contoh email informasi akun peserta"
+        loading="lazy"
+        decoding="async"
+    >
+            <figcaption>Contoh email informasi akun peserta</figcaption>
+    </figure>
+
+<h2>Login sebagai peserta ujian</h2>
+
+<p>
+    Setelah memperoleh akses, klik tombol <strong>Login</strong> pada situs, lalu masukkan username dan kata
+    sandi dengan benar.
+</p>
+
+<figure class="pd-figure ">
+    <img
+        src="https://d2dro6vj45qr65.cloudfront.net/assets/images/panduan/panduan-peserta-ujian/image2.png?v=ca9235f856"
+        alt="Tombol Login"
+        loading="lazy"
+        decoding="async"
+    >
+            <figcaption>Tombol Login</figcaption>
+    </figure>
+
+<figure class="pd-figure ">
+    <img
+        src="https://d2dro6vj45qr65.cloudfront.net/assets/images/panduan/panduan-peserta-ujian/image3.png?v=9ef55f643f"
+        alt="Halaman login"
+        loading="lazy"
+        decoding="async"
+    >
+            <figcaption>Halaman login</figcaption>
+    </figure>
+
+<div class="pd-note">
+    <p>
+        Anda juga dapat masuk melalui tombol login di halaman portal lembaga masing-masing. Melalui portal
+        lembaga, peserta cukup memasukkan <strong>nomor peserta</strong> sebagai username, tanpa perlu
+        menambahkan kode lembaga.
+    </p>
+</div>
+
+<figure class="pd-figure ">
+    <img
+        src="https://d2dro6vj45qr65.cloudfront.net/assets/images/panduan/panduan-peserta-ujian/image4.png?v=7efd95ccb5"
+        alt="Login melalui portal lembaga"
+        loading="lazy"
+        decoding="async"
+    >
+            <figcaption>Login melalui portal lembaga</figcaption>
+    </figure>
+
+<p>
+    Jika username dan kata sandi benar, peserta akan langsung masuk ke halaman dasbor yang memuat seluruh sesi
+    ujian yang akan maupun telah ditempuh.
+</p>
+
+<figure class="pd-figure ">
+    <img
+        src="https://d2dro6vj45qr65.cloudfront.net/assets/images/panduan/panduan-peserta-ujian/image5.png?v=903d2c170e"
+        alt="Dasbor peserta"
+        loading="lazy"
+        decoding="async"
+    >
+            <figcaption>Dasbor peserta</figcaption>
+    </figure>
+
+<h2>Mengerjakan ujian</h2>
+
+<h3>1. Masuk ke sesi</h3>
+
+<p>Klik tombol <strong>Buka Ujian</strong> pada sesi ujian yang akan dikerjakan.</p>
+
+<p>
+    Selanjutnya akan muncul penghitung waktu yang menampilkan sisa waktu menunggu ujian dimulai, atau sisa
+    waktu ujian apabila ujian sudah berjalan. Klik tombol <strong>Masuk Sesi</strong>.
+</p>
+
+<figure class="pd-figure ">
+    <img
+        src="https://d2dro6vj45qr65.cloudfront.net/assets/images/panduan/panduan-peserta-ujian/image6.png?v=42404a42df"
+        alt="Penghitung waktu sebelum ujian dimulai"
+        loading="lazy"
+        decoding="async"
+    >
+            <figcaption>Penghitung waktu sebelum ujian dimulai</figcaption>
+    </figure>
+
+<p>Pilih <strong>Allow</strong> atau <strong>Izinkan</strong> pada notifikasi penggunaan kamera.</p>
+
+<figure class="pd-figure ">
+    <img
+        src="https://d2dro6vj45qr65.cloudfront.net/assets/images/panduan/panduan-peserta-ujian/image7.png?v=d9786ab1c7"
+        alt="Permintaan izin penggunaan kamera"
+        loading="lazy"
+        decoding="async"
+    >
+            <figcaption>Permintaan izin penggunaan kamera</figcaption>
+    </figure>
+
+<h3>2. Menjawab soal</h3>
+
+<p>
+    Setelah memilih jawaban, konfirmasikan jawaban Anda dengan mengklik tombol <strong>Sebelumnya</strong>
+    atau <strong>Selanjutnya</strong>.
+</p>
+
+<figure class="pd-figure  is-narrow ">
+    <img
+        src="https://d2dro6vj45qr65.cloudfront.net/assets/images/panduan/panduan-peserta-ujian/image8.png?v=726531165e"
+        alt="Tombol navigasi antarsoal"
+        loading="lazy"
+        decoding="async"
+    >
+            <figcaption>Tombol navigasi antarsoal</figcaption>
+    </figure>
+
+<ul>
+    <li>Untuk soal essay, simpan uraian jawaban Anda menggunakan tombol simpan yang tersedia.</li>
+    <li>
+        Klik <strong>Tandai Ragu</strong> apabila Anda meragukan jawaban. Nomor soal tersebut akan berwarna
+        kuning sebagai penanda, dan Anda tetap dapat kembali untuk mengubah jawabannya. Jawaban yang sudah
+        dipilih tetap tersimpan meskipun ditandai ragu.
+    </li>
+</ul>
+
+<figure class="pd-figure ">
+    <img
+        src="https://d2dro6vj45qr65.cloudfront.net/assets/images/panduan/panduan-peserta-ujian/image9.png?v=ec3a4b8b8b"
+        alt="Tampilan soal dan penanda ragu"
+        loading="lazy"
+        decoding="async"
+    >
+            <figcaption>Tampilan soal dan penanda ragu</figcaption>
+    </figure>
+
+<figure class="pd-figure ">
+    <img
+        src="https://d2dro6vj45qr65.cloudfront.net/assets/images/panduan/panduan-peserta-ujian/image10.png?v=52231bef9a"
+        alt="Daftar nomor soal"
+        loading="lazy"
+        decoding="async"
+    >
+            <figcaption>Daftar nomor soal</figcaption>
+    </figure>
+
+<h3>3. Mengunggah jawaban essay</h3>
+
+<p>
+    Untuk soal essay, peserta dapat mengunggah berkas jawaban dalam format JPG, PNG, PDF, atau ZIP dengan
+    <strong>ukuran maksimal 7 MB</strong>. Klik tombol <strong>Choose File</strong> untuk memilih berkas, lalu
+    klik <strong>Simpan Jawaban</strong> apabila sudah sesuai.
+</p>
+
+<figure class="pd-figure ">
+    <img
+        src="https://d2dro6vj45qr65.cloudfront.net/assets/images/panduan/panduan-peserta-ujian/image11.png?v=5096d273a7"
+        alt="Formulir jawaban essay"
+        loading="lazy"
+        decoding="async"
+    >
+            <figcaption>Formulir jawaban essay</figcaption>
+    </figure>
+
+<h3>4. Menyelesaikan ujian</h3>
+
+<p>Klik tombol <strong>Selesai</strong> apabila Anda yakin seluruh soal sudah dikerjakan dengan benar.</p>
+
+<figure class="pd-figure ">
+    <img
+        src="https://d2dro6vj45qr65.cloudfront.net/assets/images/panduan/panduan-peserta-ujian/image12.png?v=9f2dc1f620"
+        alt="Tombol Selesai"
+        loading="lazy"
+        decoding="async"
+    >
+            <figcaption>Tombol Selesai</figcaption>
+    </figure>
+
+<p>
+    Anda akan menerima konfirmasi bahwa setelah tombol Selesai ditekan, soal tersebut
+    <strong>tidak dapat dikerjakan kembali</strong>.
+</p>
+
+<figure class="pd-figure ">
+    <img
+        src="https://d2dro6vj45qr65.cloudfront.net/assets/images/panduan/panduan-peserta-ujian/image13.png?v=d9b7110c44"
+        alt="Konfirmasi penyelesaian ujian"
+        loading="lazy"
+        decoding="async"
+    >
+            <figcaption>Konfirmasi penyelesaian ujian</figcaption>
+    </figure>
+
+<h2>Melihat hasil ujian</h2>
+
+<ul>
+    <li>Peserta dapat melihat hasil ujian secara langsung apabila soal berbentuk pilihan ganda.</li>
+    <li>
+        Apabila ujian memuat soal essay, nilai tetap dapat dilihat, tetapi nilai tersebut
+        <strong>bukan nilai final</strong> karena soal essay perlu dikoreksi terlebih dahulu oleh pihak lembaga.
+    </li>
+    <li>Setelah jawaban essay selesai dikoreksi, peserta dapat login kembali untuk melihat nilai akhir.</li>
+</ul>
+
+<figure class="pd-figure  is-narrow ">
+    <img
+        src="https://d2dro6vj45qr65.cloudfront.net/assets/images/panduan/panduan-peserta-ujian/image14.png?v=f1f3c17d5e"
+        alt="Ringkasan hasil ujian"
+        loading="lazy"
+        decoding="async"
+    >
+            <figcaption>Ringkasan hasil ujian</figcaption>
+    </figure>
+
+<p>Peserta juga dapat melihat rincian nilai hasil pengerjaannya.</p>
+
+<figure class="pd-figure ">
+    <img
+        src="https://d2dro6vj45qr65.cloudfront.net/assets/images/panduan/panduan-peserta-ujian/image15.png?v=e5bc163990"
+        alt="Rincian nilai hasil pengerjaan"
+        loading="lazy"
+        decoding="async"
+    >
+            <figcaption>Rincian nilai hasil pengerjaan</figcaption>
+    </figure>
+                </div>
+            </article>
+
+            <nav class="pd-jump">
+                                    <a href="https://app.e-ujian.com/panduan/laporan-hasil-ujian" class="pd-jump-link">
+                        <span class="pd-tag">&larr; Panduan 19</span>
+                        <span class="pd-jump-judul">Melihat Laporan Hasil Ujian</span>
+                    </a>
+                
+                                    <span class="pd-jump-empty"></span>
+                            </nav>
+        </div>
+    </div>
+    </main>
+
+    <footer class="pd-footer">
+        <div class="pd-footer-inner">
+            <div>&copy; 2026 E-Ujian</div>
+            <div class="pd-footer-links">
+                <a href="https://app.e-ujian.com/panduan">Daftar Panduan</a>
+                <a href="https://www.youtube.com/playlist?list=PLf-FzpqZS9Bo" target="_blank" rel="noopener noreferrer">Tutorial Video</a>
+                <a href="https://app.e-ujian.com/privacy-policy">Privacy Policy</a>
+                <a href="https://app.e-ujian.com/tos">Term of Service</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
